@@ -1,0 +1,2382 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<?validation-md5-digest ec1cd2eccf27ba9b4e46042b6f355655?>
+<worksheet version="3.0.3" xmlns="http://schemas.mathsoft.com/worksheet30" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:ws="http://schemas.mathsoft.com/worksheet30" xmlns:ml="http://schemas.mathsoft.com/math30" xmlns:u="http://schemas.mathsoft.com/units10" xmlns:p="http://schemas.mathsoft.com/provenance10">
+	<pointReleaseData/>
+	<metadata>
+		<generator>Mathcad Professional 14.1</generator>
+		<userData>
+			<title/>
+			<description/>
+			<author>yorha</author>
+			<company>Parametric Technology Corporation</company>
+			<keywords/>
+			<revisedBy>yorha</revisedBy>
+		</userData>
+		<identityInfo>
+			<revision>2</revision>
+			<documentID>5418E700-EA29-4871-B715-02F7AF39A05E</documentID>
+			<versionID>77FB43F8-231F-4D6A-AEBE-C76DD672C45F</versionID>
+			<parentVersionID>00000000-0000-0000-0000-000000000000</parentVersionID>
+			<branchID>00000000-0000-0000-0000-000000000000</branchID>
+		</identityInfo>
+	</metadata>
+	<settings>
+		<presentation>
+			<textRendering>
+				<textStyles>
+					<textStyle name="Normal">
+						<blockAttr margin-left="0" margin-right="0" text-indent="inherit" text-align="left" list-style-type="inherit" tabs="inherit"/>
+						<inlineAttr font-family="Arial" font-charset="0" font-size="10" font-weight="normal" font-style="normal" underline="false" line-through="false" vertical-align="baseline"/>
+					</textStyle>
+					<textStyle name="Heading 1">
+						<blockAttr margin-left="0" margin-right="0" text-indent="inherit" text-align="left" list-style-type="inherit" tabs="inherit"/>
+						<inlineAttr font-family="Arial" font-charset="0" font-size="14" font-weight="bold" font-style="normal" underline="false" line-through="false" vertical-align="baseline"/>
+					</textStyle>
+					<textStyle name="Heading 2">
+						<blockAttr margin-left="0" margin-right="0" text-indent="inherit" text-align="left" list-style-type="inherit" tabs="inherit"/>
+						<inlineAttr font-family="Arial" font-charset="0" font-size="12" font-weight="bold" font-style="italic" underline="false" line-through="false" vertical-align="baseline"/>
+					</textStyle>
+					<textStyle name="Heading 3">
+						<blockAttr margin-left="0" margin-right="0" text-indent="inherit" text-align="left" list-style-type="inherit" tabs="inherit"/>
+						<inlineAttr font-family="Arial" font-charset="0" font-size="12" font-weight="normal" font-style="normal" underline="false" line-through="false" vertical-align="baseline"/>
+					</textStyle>
+					<textStyle name="Paragraph">
+						<blockAttr margin-left="0" margin-right="0" text-indent="21" text-align="left" list-style-type="inherit" tabs="inherit"/>
+						<inlineAttr font-family="Arial" font-charset="0" font-size="10" font-weight="normal" font-style="normal" underline="false" line-through="false" vertical-align="baseline"/>
+					</textStyle>
+					<textStyle name="List">
+						<blockAttr margin-left="14.25" margin-right="0" text-indent="-14.25" text-align="left" list-style-type="inherit" tabs="inherit"/>
+						<inlineAttr font-family="Arial" font-charset="0" font-size="10" font-weight="normal" font-style="normal" underline="false" line-through="false" vertical-align="baseline"/>
+					</textStyle>
+					<textStyle name="Indent">
+						<blockAttr margin-left="108" margin-right="0" text-indent="inherit" text-align="left" list-style-type="inherit" tabs="inherit"/>
+						<inlineAttr font-family="Arial" font-charset="0" font-size="10" font-weight="normal" font-style="normal" underline="false" line-through="false" vertical-align="baseline"/>
+					</textStyle>
+					<textStyle name="Title">
+						<blockAttr margin-left="0" margin-right="0" text-indent="inherit" text-align="center" list-style-type="inherit" tabs="inherit"/>
+						<inlineAttr font-family="Times New Roman" font-charset="0" font-size="24" font-weight="bold" font-style="normal" underline="false" line-through="false" vertical-align="baseline"/>
+					</textStyle>
+					<textStyle name="Subtitle" base-style="Title">
+						<blockAttr margin-left="0" margin-right="0" text-indent="inherit" text-align="center" list-style-type="inherit" tabs="inherit"/>
+						<inlineAttr font-family="Times New Roman" font-charset="0" font-size="18" font-weight="normal" font-style="normal" underline="false" line-through="false" vertical-align="baseline"/>
+					</textStyle>
+				</textStyles>
+			</textRendering>
+			<mathRendering equation-color="#000">
+				<operators multiplication="narrow-dot" derivative="derivative" literal-subscript="large" definition="colon-equal" global-definition="triple-equal" local-definition="left-arrow" equality="bold-equal" symbolic-evaluation="right-arrow"/>
+				<mathStyles>
+					<mathStyle name="Variables" font-family="Times New Roman" font-charset="0" font-size="10" font-weight="normal" font-style="normal" underline="false"/>
+					<mathStyle name="Constants" font-family="Times New Roman" font-charset="0" font-size="10" font-weight="normal" font-style="normal" underline="false"/>
+					<mathStyle name="User 1" font-family="Arial" font-charset="0" font-size="10" font-weight="normal" font-style="normal" underline="false"/>
+					<mathStyle name="User 2" font-family="Courier New" font-charset="0" font-size="10" font-weight="normal" font-style="normal" underline="false"/>
+					<mathStyle name="User 3" font-family="Arial" font-charset="0" font-size="10" font-weight="bold" font-style="normal" underline="false"/>
+					<mathStyle name="User 4" font-family="Times New Roman" font-charset="0" font-size="10" font-weight="normal" font-style="italic" underline="false"/>
+					<mathStyle name="User 5" font-family="Times New Roman" font-charset="0" font-size="10" font-weight="normal" font-style="normal" underline="false"/>
+					<mathStyle name="User 6" font-family="Arial" font-charset="0" font-size="10" font-weight="normal" font-style="normal" underline="false"/>
+					<mathStyle name="User 7" font-family="Times New Roman" font-charset="0" font-size="10" font-weight="normal" font-style="normal" underline="false"/>
+					<mathStyle name="Math Text Font" font-family="Times New Roman" font-charset="0" font-size="14" font-weight="normal" font-style="normal" underline="false"/>
+				</mathStyles>
+				<dimensionNames mass="mass" length="length" time="time" current="current" thermodynamic-temperature="temperature" luminous-intensity="luminosity" amount-of-substance="substance" display="false"/>
+				<symbolics derivation-steps-style="vertical-insert" show-comments="false" evaluate-in-place="false"/>
+				<results numeric-only="true">
+					<general precision="3" show-trailing-zeros="false" radix="dec" complex-threshold="10" zero-threshold="15" imaginary-value="i" exponential-threshold="3"/>
+					<matrix display-style="auto" expand-nested-arrays="false"/>
+					<unit format-units="true" simplify-units="true" fractional-unit-exponent="false"/>
+				</results>
+			</mathRendering>
+			<pageModel show-page-frame="false" show-header-frame="false" show-footer-frame="false" header-footer-start-page="1" paper-code="1" orientation="portrait" print-single-page-width="false" page-width="612" page-height="792">
+				<margins left="86.4" right="86.4" top="86.4" bottom="86.4"/>
+				<header use-full-page-width="false"/>
+				<footer use-full-page-width="false"/>
+			</pageModel>
+			<colorModel background-color="#fff" default-highlight-color="#ffff80"/>
+			<language math="ru" UI="ru"/>
+		</presentation>
+		<calculation>
+			<builtInVariables array-origin="0" convergence-tolerance="0.001" constraint-tolerance="0.001" random-seed="1" prn-precision="4" prn-col-width="8"/>
+			<calculationBehavior automatic-recalculation="true" matrix-strict-singularity-check="false" optimize-expressions="false" exact-boolean="true" strings-use-origin="false" zero-over-zero="error">
+				<compatibility multiple-assignment="MC12" local-assignment="MC11"/>
+			</calculationBehavior>
+			<units>
+				<currentUnitSystem name="si" customized="false"/>
+			</units>
+		</calculation>
+		<editor view-annotations="false" view-regions="false">
+			<ruler is-visible="false" ruler-unit="in"/>
+			<plotTemplate>
+				<xy item-idref="1"/>
+			</plotTemplate>
+			<grid granularity-x="6" granularity-y="6"/>
+		</editor>
+		<fileFormat image-type="image/png" image-quality="75" save-numeric-results="true" exclude-large-results="true" save-text-images="false" screen-dpi="96"/>
+		<miscellaneous>
+			<handbook handbook-region-tag-ub="72" can-delete-original-handbook-regions="true" can-delete-user-regions="true" can-print="true" can-copy="true" can-save="true" file-permission-mask="4294967295"/>
+		</miscellaneous>
+	</settings>
+	<regions>
+		<region region-id="1" left="12" top="15" width="26.25" height="12.75" align-x="25.5" align-y="24" show-border="false" show-highlight="false" is-protected="true" z-order="0" background-color="inherit" tag="">
+			<math optimize="false" disable-calc="false">
+				<ml:provenance expr-id="1" xmlns:ml="http://schemas.mathsoft.com/math30">
+					<originRef doc-id="84286B0C-741A-4C7D-859A-F31FBCFEBE8C" version-id="E0BDE1B6-EB6A-4C3D-9100-7A493DBABDB7" branch-id="00000000-0000-0000-0000-000000000000" revision-num="10" is-modified="false" region-id="0" href="C:\Users\yorha\Desktop\TAY_LR2\ЛР2_БУТЧЕНКО_1.xmcd" xmlns="http://schemas.mathsoft.com/provenance10">
+						<hash>761288de3f3d38412de4baddb899a7ee</hash>
+					</originRef>
+					<parentRef doc-id="DAEA40C8-9E72-4109-A9E1-0CAE3502557D" version-id="361B9D8F-C1B2-482C-A964-B73CC485B19E" branch-id="00000000-0000-0000-0000-000000000000" revision-num="5" is-modified="false" region-id="0" href="C:\Users\yorha\Desktop\TAY_LR2\ЛР2_БУТЧЕНКО_5.xmcd" xmlns="http://schemas.mathsoft.com/provenance10">
+						<hash>a8af780f0f9c956f32790e0ace31e7df</hash>
+					</parentRef>
+					<comment xmlns="http://schemas.mathsoft.com/provenance10"/>
+					<originComment xmlns="http://schemas.mathsoft.com/provenance10"/>
+					<contentHash xmlns="http://schemas.mathsoft.com/provenance10">ae6bc5fa7b865e1f17173e66b9078eb5</contentHash>
+					<ml:define warning="WarnRedefinedBIUnit">
+						<ml:id xml:space="preserve">m</ml:id>
+						<ml:real>0</ml:real>
+					</ml:define>
+				</ml:provenance>
+			</math>
+			<rendering item-idref="2">
+				<element-image-map>
+					<box left="1.5" top="0.75" width="24.75" height="11.25" expr-idref="1" xmlns="http://schemas.mathsoft.com/worksheet30"/>
+				</element-image-map>
+			</rendering>
+		</region>
+		<region region-id="2" left="12" top="39" width="24.75" height="12.75" align-x="24" align-y="48" show-border="false" show-highlight="false" is-protected="true" z-order="0" background-color="inherit" tag="">
+			<math optimize="false" disable-calc="false">
+				<ml:provenance expr-id="1" xmlns:ml="http://schemas.mathsoft.com/math30">
+					<originRef doc-id="84286B0C-741A-4C7D-859A-F31FBCFEBE8C" version-id="E0BDE1B6-EB6A-4C3D-9100-7A493DBABDB7" branch-id="00000000-0000-0000-0000-000000000000" revision-num="10" is-modified="false" region-id="0" href="C:\Users\yorha\Desktop\TAY_LR2\ЛР2_БУТЧЕНКО_1.xmcd" xmlns="http://schemas.mathsoft.com/provenance10">
+						<hash>761288de3f3d38412de4baddb899a7ee</hash>
+					</originRef>
+					<parentRef doc-id="DAEA40C8-9E72-4109-A9E1-0CAE3502557D" version-id="361B9D8F-C1B2-482C-A964-B73CC485B19E" branch-id="00000000-0000-0000-0000-000000000000" revision-num="5" is-modified="false" region-id="0" href="C:\Users\yorha\Desktop\TAY_LR2\ЛР2_БУТЧЕНКО_5.xmcd" xmlns="http://schemas.mathsoft.com/provenance10">
+						<hash>a8af780f0f9c956f32790e0ace31e7df</hash>
+					</parentRef>
+					<comment xmlns="http://schemas.mathsoft.com/provenance10"/>
+					<originComment xmlns="http://schemas.mathsoft.com/provenance10"/>
+					<contentHash xmlns="http://schemas.mathsoft.com/provenance10">723f33afb64946c4fab0c490f8c3fe72</contentHash>
+					<ml:define>
+						<ml:id xml:space="preserve">n</ml:id>
+						<ml:real>3</ml:real>
+					</ml:define>
+				</ml:provenance>
+			</math>
+			<rendering item-idref="3">
+				<element-image-map>
+					<box left="1.5" top="0.75" width="23.25" height="11.25" expr-idref="1" xmlns="http://schemas.mathsoft.com/worksheet30"/>
+				</element-image-map>
+			</rendering>
+		</region>
+		<region region-id="3" left="12" top="57" width="80.25" height="18.75" align-x="29.25" align-y="72" show-border="false" show-highlight="false" is-protected="true" z-order="0" background-color="inherit" tag="">
+			<math optimize="false" disable-calc="false">
+				<ml:provenance expr-id="1" xmlns:ml="http://schemas.mathsoft.com/math30">
+					<originRef doc-id="84286B0C-741A-4C7D-859A-F31FBCFEBE8C" version-id="E0BDE1B6-EB6A-4C3D-9100-7A493DBABDB7" branch-id="00000000-0000-0000-0000-000000000000" revision-num="10" is-modified="false" region-id="0" href="C:\Users\yorha\Desktop\TAY_LR2\ЛР2_БУТЧЕНКО_1.xmcd" xmlns="http://schemas.mathsoft.com/provenance10">
+						<hash>761288de3f3d38412de4baddb899a7ee</hash>
+					</originRef>
+					<parentRef doc-id="DAEA40C8-9E72-4109-A9E1-0CAE3502557D" version-id="361B9D8F-C1B2-482C-A964-B73CC485B19E" branch-id="00000000-0000-0000-0000-000000000000" revision-num="5" is-modified="false" region-id="0" href="C:\Users\yorha\Desktop\TAY_LR2\ЛР2_БУТЧЕНКО_5.xmcd" xmlns="http://schemas.mathsoft.com/provenance10">
+						<hash>a8af780f0f9c956f32790e0ace31e7df</hash>
+					</parentRef>
+					<comment xmlns="http://schemas.mathsoft.com/provenance10"/>
+					<originComment xmlns="http://schemas.mathsoft.com/provenance10"/>
+					<contentHash xmlns="http://schemas.mathsoft.com/provenance10">ba983709ed5398e899cefc62d1e8fc30</contentHash>
+					<ml:define>
+						<ml:id xml:space="preserve">R1</ml:id>
+						<ml:apply>
+							<ml:mult/>
+							<ml:apply>
+								<ml:mult/>
+								<ml:parens>
+									<ml:apply>
+										<ml:plus/>
+										<ml:id xml:space="preserve">m</ml:id>
+										<ml:real>1</ml:real>
+									</ml:apply>
+								</ml:parens>
+								<ml:real>1</ml:real>
+							</ml:apply>
+							<ml:apply>
+								<ml:pow/>
+								<ml:real>10</ml:real>
+								<ml:real>3</ml:real>
+							</ml:apply>
+						</ml:apply>
+					</ml:define>
+				</ml:provenance>
+			</math>
+			<rendering item-idref="4">
+				<element-image-map>
+					<box left="1.5" top="0.75" width="78.75" height="17.25" expr-idref="1" xmlns="http://schemas.mathsoft.com/worksheet30"/>
+				</element-image-map>
+			</rendering>
+		</region>
+		<region region-id="4" left="12" top="81" width="85.5" height="18.75" align-x="29.25" align-y="96" show-border="false" show-highlight="false" is-protected="true" z-order="0" background-color="inherit" tag="">
+			<math optimize="false" disable-calc="false">
+				<ml:provenance expr-id="1" xmlns:ml="http://schemas.mathsoft.com/math30">
+					<originRef doc-id="84286B0C-741A-4C7D-859A-F31FBCFEBE8C" version-id="E0BDE1B6-EB6A-4C3D-9100-7A493DBABDB7" branch-id="00000000-0000-0000-0000-000000000000" revision-num="10" is-modified="false" region-id="0" href="C:\Users\yorha\Desktop\TAY_LR2\ЛР2_БУТЧЕНКО_1.xmcd" xmlns="http://schemas.mathsoft.com/provenance10">
+						<hash>761288de3f3d38412de4baddb899a7ee</hash>
+					</originRef>
+					<parentRef doc-id="DAEA40C8-9E72-4109-A9E1-0CAE3502557D" version-id="361B9D8F-C1B2-482C-A964-B73CC485B19E" branch-id="00000000-0000-0000-0000-000000000000" revision-num="5" is-modified="false" region-id="0" href="C:\Users\yorha\Desktop\TAY_LR2\ЛР2_БУТЧЕНКО_5.xmcd" xmlns="http://schemas.mathsoft.com/provenance10">
+						<hash>a8af780f0f9c956f32790e0ace31e7df</hash>
+					</parentRef>
+					<comment xmlns="http://schemas.mathsoft.com/provenance10"/>
+					<originComment xmlns="http://schemas.mathsoft.com/provenance10"/>
+					<contentHash xmlns="http://schemas.mathsoft.com/provenance10">e438501e416c5e906f9ff53b215d5e81</contentHash>
+					<ml:define>
+						<ml:id xml:space="preserve">R2</ml:id>
+						<ml:apply>
+							<ml:mult/>
+							<ml:apply>
+								<ml:mult/>
+								<ml:parens>
+									<ml:apply>
+										<ml:plus/>
+										<ml:id xml:space="preserve">n</ml:id>
+										<ml:real>1</ml:real>
+									</ml:apply>
+								</ml:parens>
+								<ml:real>6.8</ml:real>
+							</ml:apply>
+							<ml:apply>
+								<ml:pow/>
+								<ml:real>10</ml:real>
+								<ml:real>3</ml:real>
+							</ml:apply>
+						</ml:apply>
+					</ml:define>
+				</ml:provenance>
+			</math>
+			<rendering item-idref="5">
+				<element-image-map>
+					<box left="1.5" top="0.75" width="84" height="17.25" expr-idref="1" xmlns="http://schemas.mathsoft.com/worksheet30"/>
+				</element-image-map>
+			</rendering>
+		</region>
+		<region region-id="5" left="12" top="105" width="107.25" height="18.75" align-x="24.75" align-y="120" show-border="false" show-highlight="false" is-protected="true" z-order="0" background-color="inherit" tag="">
+			<math optimize="false" disable-calc="false">
+				<ml:provenance expr-id="1" xmlns:ml="http://schemas.mathsoft.com/math30">
+					<originRef doc-id="84286B0C-741A-4C7D-859A-F31FBCFEBE8C" version-id="E0BDE1B6-EB6A-4C3D-9100-7A493DBABDB7" branch-id="00000000-0000-0000-0000-000000000000" revision-num="10" is-modified="false" region-id="0" href="C:\Users\yorha\Desktop\TAY_LR2\ЛР2_БУТЧЕНКО_1.xmcd" xmlns="http://schemas.mathsoft.com/provenance10">
+						<hash>761288de3f3d38412de4baddb899a7ee</hash>
+					</originRef>
+					<parentRef doc-id="DAEA40C8-9E72-4109-A9E1-0CAE3502557D" version-id="361B9D8F-C1B2-482C-A964-B73CC485B19E" branch-id="00000000-0000-0000-0000-000000000000" revision-num="5" is-modified="false" region-id="0" href="C:\Users\yorha\Desktop\TAY_LR2\ЛР2_БУТЧЕНКО_5.xmcd" xmlns="http://schemas.mathsoft.com/provenance10">
+						<hash>a8af780f0f9c956f32790e0ace31e7df</hash>
+					</parentRef>
+					<comment xmlns="http://schemas.mathsoft.com/provenance10"/>
+					<originComment xmlns="http://schemas.mathsoft.com/provenance10"/>
+					<contentHash xmlns="http://schemas.mathsoft.com/provenance10">2310c006fe5037f6054a0cc817352f4d</contentHash>
+					<ml:define warning="WarnRedefinedBIUnit">
+						<ml:id xml:space="preserve">C</ml:id>
+						<ml:apply>
+							<ml:mult/>
+							<ml:apply>
+								<ml:mult/>
+								<ml:parens>
+									<ml:apply>
+										<ml:plus/>
+										<ml:apply>
+											<ml:plus/>
+											<ml:id xml:space="preserve">m</ml:id>
+											<ml:id xml:space="preserve">n</ml:id>
+										</ml:apply>
+										<ml:real>1</ml:real>
+									</ml:apply>
+								</ml:parens>
+								<ml:real>2.2</ml:real>
+							</ml:apply>
+							<ml:apply>
+								<ml:pow/>
+								<ml:real>10</ml:real>
+								<ml:real>-9</ml:real>
+							</ml:apply>
+						</ml:apply>
+					</ml:define>
+				</ml:provenance>
+			</math>
+			<rendering item-idref="6">
+				<element-image-map>
+					<box left="1.5" top="0.75" width="105.75" height="17.25" expr-idref="1" xmlns="http://schemas.mathsoft.com/worksheet30"/>
+				</element-image-map>
+			</rendering>
+		</region>
+		<region region-id="6" left="12" top="129" width="45.75" height="18.75" align-x="36" align-y="144" show-border="false" show-highlight="false" is-protected="true" z-order="0" background-color="inherit" tag="">
+			<math optimize="false" disable-calc="false">
+				<ml:provenance expr-id="1" xmlns:ml="http://schemas.mathsoft.com/math30">
+					<originRef doc-id="84286B0C-741A-4C7D-859A-F31FBCFEBE8C" version-id="E0BDE1B6-EB6A-4C3D-9100-7A493DBABDB7" branch-id="00000000-0000-0000-0000-000000000000" revision-num="10" is-modified="false" region-id="0" href="C:\Users\yorha\Desktop\TAY_LR2\ЛР2_БУТЧЕНКО_1.xmcd" xmlns="http://schemas.mathsoft.com/provenance10">
+						<hash>761288de3f3d38412de4baddb899a7ee</hash>
+					</originRef>
+					<parentRef doc-id="DAEA40C8-9E72-4109-A9E1-0CAE3502557D" version-id="361B9D8F-C1B2-482C-A964-B73CC485B19E" branch-id="00000000-0000-0000-0000-000000000000" revision-num="5" is-modified="false" region-id="0" href="C:\Users\yorha\Desktop\TAY_LR2\ЛР2_БУТЧЕНКО_5.xmcd" xmlns="http://schemas.mathsoft.com/provenance10">
+						<hash>a8af780f0f9c956f32790e0ace31e7df</hash>
+					</parentRef>
+					<comment xmlns="http://schemas.mathsoft.com/provenance10"/>
+					<originComment xmlns="http://schemas.mathsoft.com/provenance10"/>
+					<contentHash xmlns="http://schemas.mathsoft.com/provenance10">dc84ef2eb39d0432677f94394ff7a478</contentHash>
+					<ml:define>
+						<ml:id xml:space="preserve">Koy</ml:id>
+						<ml:apply>
+							<ml:pow/>
+							<ml:real>10</ml:real>
+							<ml:real>4</ml:real>
+						</ml:apply>
+					</ml:define>
+				</ml:provenance>
+			</math>
+			<rendering item-idref="7">
+				<element-image-map>
+					<box left="1.5" top="0.75" width="44.25" height="17.25" expr-idref="1" xmlns="http://schemas.mathsoft.com/worksheet30"/>
+				</element-image-map>
+			</rendering>
+		</region>
+		<region region-id="7" left="12" top="159" width="81.75" height="12.75" align-x="24" align-y="168" show-border="false" show-highlight="false" is-protected="true" z-order="0" background-color="inherit" tag="">
+			<math optimize="false" disable-calc="false">
+				<ml:provenance expr-id="1" xmlns:ml="http://schemas.mathsoft.com/math30">
+					<originRef doc-id="84286B0C-741A-4C7D-859A-F31FBCFEBE8C" version-id="E0BDE1B6-EB6A-4C3D-9100-7A493DBABDB7" branch-id="00000000-0000-0000-0000-000000000000" revision-num="10" is-modified="false" region-id="0" href="C:\Users\yorha\Desktop\TAY_LR2\ЛР2_БУТЧЕНКО_1.xmcd" xmlns="http://schemas.mathsoft.com/provenance10">
+						<hash>761288de3f3d38412de4baddb899a7ee</hash>
+					</originRef>
+					<parentRef doc-id="DAEA40C8-9E72-4109-A9E1-0CAE3502557D" version-id="361B9D8F-C1B2-482C-A964-B73CC485B19E" branch-id="00000000-0000-0000-0000-000000000000" revision-num="5" is-modified="false" region-id="0" href="C:\Users\yorha\Desktop\TAY_LR2\ЛР2_БУТЧЕНКО_5.xmcd" xmlns="http://schemas.mathsoft.com/provenance10">
+						<hash>a8af780f0f9c956f32790e0ace31e7df</hash>
+					</parentRef>
+					<comment xmlns="http://schemas.mathsoft.com/provenance10"/>
+					<originComment xmlns="http://schemas.mathsoft.com/provenance10"/>
+					<contentHash xmlns="http://schemas.mathsoft.com/provenance10">9f4aa0e6e3edfaf867dd103aeec4b643</contentHash>
+					<ml:define>
+						<ml:id xml:space="preserve">f</ml:id>
+						<ml:range>
+							<ml:sequence>
+								<ml:real>10</ml:real>
+								<ml:real>20</ml:real>
+							</ml:sequence>
+							<ml:real>1000000</ml:real>
+						</ml:range>
+					</ml:define>
+				</ml:provenance>
+			</math>
+			<rendering item-idref="8">
+				<element-image-map>
+					<box left="1.5" top="0.75" width="80.25" height="11.25" expr-idref="1" xmlns="http://schemas.mathsoft.com/worksheet30"/>
+				</element-image-map>
+			</rendering>
+		</region>
+		<region region-id="8" left="12" top="183" width="54" height="12.75" align-x="38.25" align-y="192" show-border="false" show-highlight="false" is-protected="true" z-order="0" background-color="inherit" tag="">
+			<math optimize="false" disable-calc="false">
+				<ml:provenance expr-id="1" xmlns:ml="http://schemas.mathsoft.com/math30">
+					<originRef doc-id="84286B0C-741A-4C7D-859A-F31FBCFEBE8C" version-id="E0BDE1B6-EB6A-4C3D-9100-7A493DBABDB7" branch-id="00000000-0000-0000-0000-000000000000" revision-num="10" is-modified="false" region-id="0" href="C:\Users\yorha\Desktop\TAY_LR2\ЛР2_БУТЧЕНКО_1.xmcd" xmlns="http://schemas.mathsoft.com/provenance10">
+						<hash>761288de3f3d38412de4baddb899a7ee</hash>
+					</originRef>
+					<parentRef doc-id="DAEA40C8-9E72-4109-A9E1-0CAE3502557D" version-id="361B9D8F-C1B2-482C-A964-B73CC485B19E" branch-id="00000000-0000-0000-0000-000000000000" revision-num="5" is-modified="false" region-id="0" href="C:\Users\yorha\Desktop\TAY_LR2\ЛР2_БУТЧЕНКО_5.xmcd" xmlns="http://schemas.mathsoft.com/provenance10">
+						<hash>a8af780f0f9c956f32790e0ace31e7df</hash>
+					</parentRef>
+					<comment xmlns="http://schemas.mathsoft.com/provenance10"/>
+					<originComment xmlns="http://schemas.mathsoft.com/provenance10"/>
+					<contentHash xmlns="http://schemas.mathsoft.com/provenance10">6b0f32bee2688064f0f9424a3d751a9e</contentHash>
+					<ml:define>
+						<ml:function>
+							<ml:id xml:space="preserve">ω</ml:id>
+							<ml:boundVars>
+								<ml:id xml:space="preserve">f</ml:id>
+							</ml:boundVars>
+						</ml:function>
+						<ml:apply>
+							<ml:mult/>
+							<ml:apply>
+								<ml:mult style="auto-select"/>
+								<ml:real>2</ml:real>
+								<ml:id xml:space="preserve">π</ml:id>
+							</ml:apply>
+							<ml:id xml:space="preserve">f</ml:id>
+						</ml:apply>
+					</ml:define>
+				</ml:provenance>
+			</math>
+			<rendering item-idref="9">
+				<element-image-map>
+					<box left="1.5" top="0.75" width="52.5" height="11.25" expr-idref="1" xmlns="http://schemas.mathsoft.com/worksheet30"/>
+				</element-image-map>
+			</rendering>
+		</region>
+		<region region-id="9" left="12" top="207" width="58.5" height="12.75" align-x="37.5" align-y="216" show-border="false" show-highlight="false" is-protected="true" z-order="0" background-color="inherit" tag="">
+			<math optimize="false" disable-calc="false">
+				<ml:provenance expr-id="1" xmlns:ml="http://schemas.mathsoft.com/math30">
+					<originRef doc-id="84286B0C-741A-4C7D-859A-F31FBCFEBE8C" version-id="E0BDE1B6-EB6A-4C3D-9100-7A493DBABDB7" branch-id="00000000-0000-0000-0000-000000000000" revision-num="10" is-modified="false" region-id="0" href="C:\Users\yorha\Desktop\TAY_LR2\ЛР2_БУТЧЕНКО_1.xmcd" xmlns="http://schemas.mathsoft.com/provenance10">
+						<hash>761288de3f3d38412de4baddb899a7ee</hash>
+					</originRef>
+					<parentRef doc-id="DAEA40C8-9E72-4109-A9E1-0CAE3502557D" version-id="361B9D8F-C1B2-482C-A964-B73CC485B19E" branch-id="00000000-0000-0000-0000-000000000000" revision-num="5" is-modified="false" region-id="0" href="C:\Users\yorha\Desktop\TAY_LR2\ЛР2_БУТЧЕНКО_5.xmcd" xmlns="http://schemas.mathsoft.com/provenance10">
+						<hash>a8af780f0f9c956f32790e0ace31e7df</hash>
+					</parentRef>
+					<comment xmlns="http://schemas.mathsoft.com/provenance10"/>
+					<originComment xmlns="http://schemas.mathsoft.com/provenance10"/>
+					<contentHash xmlns="http://schemas.mathsoft.com/provenance10">e5676cbafdd6cfad6a67d117d376bf5a</contentHash>
+					<ml:define>
+						<ml:function>
+							<ml:id xml:space="preserve">p</ml:id>
+							<ml:boundVars>
+								<ml:id xml:space="preserve">f</ml:id>
+							</ml:boundVars>
+						</ml:function>
+						<ml:apply>
+							<ml:mult/>
+							<ml:imag symbol="i">1</ml:imag>
+							<ml:apply>
+								<ml:id xml:space="preserve">ω</ml:id>
+								<ml:id xml:space="preserve">f</ml:id>
+							</ml:apply>
+						</ml:apply>
+					</ml:define>
+				</ml:provenance>
+			</math>
+			<rendering item-idref="10">
+				<element-image-map>
+					<box left="1.5" top="0.75" width="57" height="11.25" expr-idref="1" xmlns="http://schemas.mathsoft.com/worksheet30"/>
+				</element-image-map>
+			</rendering>
+		</region>
+		<region region-id="10" left="24" top="224.25" width="115.5" height="27.75" align-x="57.75" align-y="240" show-border="false" show-highlight="false" is-protected="true" z-order="0" background-color="inherit" tag="">
+			<math optimize="false" disable-calc="false">
+				<ml:define xmlns:ml="http://schemas.mathsoft.com/math30">
+					<ml:function>
+						<ml:id xml:space="preserve">W6</ml:id>
+						<ml:boundVars>
+							<ml:id xml:space="preserve">f</ml:id>
+						</ml:boundVars>
+					</ml:function>
+					<ml:apply>
+						<ml:div/>
+						<ml:apply>
+							<ml:neg/>
+							<ml:parens>
+								<ml:apply>
+									<ml:plus/>
+									<ml:real>1</ml:real>
+									<ml:apply>
+										<ml:mult/>
+										<ml:apply>
+											<ml:mult/>
+											<ml:apply>
+												<ml:id xml:space="preserve">p</ml:id>
+												<ml:id xml:space="preserve">f</ml:id>
+											</ml:apply>
+											<ml:id xml:space="preserve">R2</ml:id>
+										</ml:apply>
+										<ml:id xml:space="preserve">C</ml:id>
+									</ml:apply>
+								</ml:apply>
+							</ml:parens>
+						</ml:apply>
+						<ml:parens>
+							<ml:apply>
+								<ml:mult/>
+								<ml:apply>
+									<ml:mult/>
+									<ml:apply>
+										<ml:id xml:space="preserve">p</ml:id>
+										<ml:id xml:space="preserve">f</ml:id>
+									</ml:apply>
+									<ml:id xml:space="preserve">R1</ml:id>
+								</ml:apply>
+								<ml:id xml:space="preserve">C</ml:id>
+							</ml:apply>
+						</ml:parens>
+					</ml:apply>
+				</ml:define>
+			</math>
+			<rendering item-idref="11"/>
+		</region>
+		<region region-id="11" left="24" top="267" width="121.5" height="12.75" align-x="55.5" align-y="276" show-border="false" show-highlight="false" is-protected="true" z-order="0" background-color="inherit" tag="">
+			<math optimize="false" disable-calc="false">
+				<ml:define xmlns:ml="http://schemas.mathsoft.com/math30">
+					<ml:function>
+						<ml:id xml:space="preserve">A6</ml:id>
+						<ml:boundVars>
+							<ml:id xml:space="preserve">f</ml:id>
+						</ml:boundVars>
+					</ml:function>
+					<ml:apply>
+						<ml:mult/>
+						<ml:real>20</ml:real>
+						<ml:apply>
+							<ml:id xml:space="preserve">log</ml:id>
+							<ml:sequence>
+								<ml:apply>
+									<ml:absval/>
+									<ml:apply>
+										<ml:id xml:space="preserve">W6</ml:id>
+										<ml:id xml:space="preserve">f</ml:id>
+									</ml:apply>
+								</ml:apply>
+								<ml:real>10</ml:real>
+							</ml:sequence>
+						</ml:apply>
+					</ml:apply>
+				</ml:define>
+			</math>
+			<rendering item-idref="12"/>
+		</region>
+		<region region-id="12" left="24" top="284.25" width="105.75" height="27.75" align-x="54.75" align-y="300" show-border="false" show-highlight="false" is-protected="true" z-order="0" background-color="inherit" tag="">
+			<math optimize="false" disable-calc="false">
+				<ml:define xmlns:ml="http://schemas.mathsoft.com/math30">
+					<ml:function>
+						<ml:id xml:space="preserve">ϕ6</ml:id>
+						<ml:boundVars>
+							<ml:id xml:space="preserve">f</ml:id>
+						</ml:boundVars>
+					</ml:function>
+					<ml:apply>
+						<ml:mult/>
+						<ml:apply>
+							<ml:id xml:space="preserve">arg</ml:id>
+							<ml:apply>
+								<ml:id xml:space="preserve">W6</ml:id>
+								<ml:id xml:space="preserve">f</ml:id>
+							</ml:apply>
+						</ml:apply>
+						<ml:apply>
+							<ml:div/>
+							<ml:real>180</ml:real>
+							<ml:id xml:space="preserve">π</ml:id>
+						</ml:apply>
+					</ml:apply>
+				</ml:define>
+			</math>
+			<rendering item-idref="13"/>
+		</region>
+		<region region-id="18" left="6" top="336" width="315.75" height="230.25" align-x="6" align-y="336" show-border="false" show-highlight="false" is-protected="true" z-order="0" background-color="inherit" tag="">
+			<plot disable-calc="false" item-idref="14"/>
+			<rendering item-idref="15"/>
+		</region>
+		<region region-id="19" left="336" top="336" width="266.25" height="242.25" align-x="336" align-y="336" show-border="false" show-highlight="false" is-protected="true" z-order="0" background-color="inherit" tag="">
+			<plot disable-calc="false" item-idref="16"/>
+			<rendering item-idref="17"/>
+		</region>
+		<region region-id="27" left="42" top="588" width="276" height="242.25" align-x="42" align-y="588" show-border="false" show-highlight="false" is-protected="true" z-order="0" background-color="inherit" tag="">
+			<plot disable-calc="false" item-idref="18"/>
+			<rendering item-idref="19"/>
+		</region>
+		<region region-id="26" left="336" top="588" width="270.75" height="236.25" align-x="336" align-y="588" show-border="false" show-highlight="false" is-protected="true" z-order="0" background-color="inherit" tag="">
+			<plot disable-calc="false" item-idref="20"/>
+			<rendering item-idref="21"/>
+		</region>
+		<region region-id="44" left="6" top="858" width="517.5" height="200.25" align-x="6" align-y="858" show-border="false" show-highlight="false" is-protected="true" z-order="0" background-color="inherit" tag="">
+			<plot disable-calc="false" item-idref="22"/>
+			<rendering item-idref="23"/>
+		</region>
+		<region region-id="31" left="60" top="1119" width="22.5" height="12.75" align-x="70.5" align-y="1128" show-border="false" show-highlight="false" is-protected="true" z-order="0" background-color="inherit" tag="">
+			<math optimize="false" disable-calc="false">
+				<ml:id xml:space="preserve" xmlns:ml="http://schemas.mathsoft.com/math30">Нули</ml:id>
+			</math>
+			<rendering item-idref="24"/>
+		</region>
+		<region region-id="39" left="222" top="1119" width="33.75" height="12.75" align-x="237.75" align-y="1128" show-border="false" show-highlight="false" is-protected="true" z-order="0" background-color="inherit" tag="">
+			<math optimize="false" disable-calc="false">
+				<ml:id xml:space="preserve" xmlns:ml="http://schemas.mathsoft.com/math30">Полюса</ml:id>
+			</math>
+			<rendering item-idref="25"/>
+		</region>
+		<region region-id="32" left="54" top="1136.25" width="45.75" height="27.75" align-x="69" align-y="1152" show-border="false" show-highlight="false" is-protected="true" z-order="0" background-color="inherit" tag="">
+			<math optimize="false" disable-calc="false">
+				<ml:define xmlns:ml="http://schemas.mathsoft.com/math30">
+					<ml:id xml:space="preserve">z6</ml:id>
+					<ml:apply>
+						<ml:div/>
+						<ml:real>-1</ml:real>
+						<ml:apply>
+							<ml:mult/>
+							<ml:id xml:space="preserve">R2</ml:id>
+							<ml:id xml:space="preserve">C</ml:id>
+						</ml:apply>
+					</ml:apply>
+				</ml:define>
+			</math>
+			<rendering item-idref="26"/>
+		</region>
+		<region region-id="33" left="108" top="1137" width="77.25" height="18.75" align-x="121.5" align-y="1152" show-border="false" show-highlight="false" is-protected="true" z-order="0" background-color="inherit" tag="">
+			<math optimize="false" disable-calc="false">
+				<ml:eval placeholderMultiplicationStyle="default" xmlns:ml="http://schemas.mathsoft.com/math30">
+					<ml:id xml:space="preserve">z6</ml:id>
+					<result xmlns="http://schemas.mathsoft.com/math30">
+						<ml:real>-4177.8074866310153</ml:real>
+					</result>
+				</ml:eval>
+			</math>
+			<rendering item-idref="27"/>
+		</region>
+		<region region-id="40" left="222" top="1143" width="42.75" height="12.75" align-x="252" align-y="1152" show-border="false" show-highlight="false" is-protected="true" z-order="0" background-color="inherit" tag="">
+			<math optimize="false" disable-calc="false">
+				<ml:define xmlns:ml="http://schemas.mathsoft.com/math30">
+					<ml:id xml:space="preserve">polus</ml:id>
+					<ml:real>0</ml:real>
+				</ml:define>
+			</math>
+			<rendering item-idref="28"/>
+		</region>
+		<region region-id="43" left="60" top="1184.25" width="159.75" height="12" align-x="75.75" align-y="1194" show-border="false" show-highlight="false" is-protected="true" z-order="0" background-color="inherit" tag="">
+			<text use-page-width="false" push-down="false" lock-width="false">
+				<p style="Normal" margin-left="inherit" margin-right="inherit" text-indent="inherit" text-align="inherit" list-style-type="inherit" tabs="inherit">Модуль и фаза на особых частотах</p>
+			</text>
+		</region>
+		<region region-id="45" left="66" top="1214.25" width="52.5" height="27.75" align-x="87.75" align-y="1230" show-border="false" show-highlight="false" is-protected="true" z-order="0" background-color="inherit" tag="">
+			<math optimize="false" disable-calc="false">
+				<ml:define xmlns:ml="http://schemas.mathsoft.com/math30">
+					<ml:id xml:space="preserve">ωz6</ml:id>
+					<ml:apply>
+						<ml:div/>
+						<ml:real>1</ml:real>
+						<ml:apply>
+							<ml:mult/>
+							<ml:id xml:space="preserve">R2</ml:id>
+							<ml:id xml:space="preserve">C</ml:id>
+						</ml:apply>
+					</ml:apply>
+				</ml:define>
+			</math>
+			<rendering item-idref="29"/>
+		</region>
+		<region region-id="46" left="144" top="1215" width="78.75" height="18.75" align-x="164.25" align-y="1230" show-border="false" show-highlight="false" is-protected="true" z-order="0" background-color="inherit" tag="">
+			<math optimize="false" disable-calc="false">
+				<ml:eval placeholderMultiplicationStyle="default" xmlns:ml="http://schemas.mathsoft.com/math30">
+					<ml:id xml:space="preserve">ωz6</ml:id>
+					<result xmlns="http://schemas.mathsoft.com/math30">
+						<ml:real>4177.8074866310153</ml:real>
+					</result>
+				</ml:eval>
+			</math>
+			<rendering item-idref="30"/>
+		</region>
+		<region region-id="49" left="72" top="1250.25" width="45" height="27.75" align-x="90.75" align-y="1266" show-border="false" show-highlight="false" is-protected="true" z-order="0" background-color="inherit" tag="">
+			<math optimize="false" disable-calc="false">
+				<ml:define xmlns:ml="http://schemas.mathsoft.com/math30">
+					<ml:id xml:space="preserve">fz6</ml:id>
+					<ml:apply>
+						<ml:div/>
+						<ml:id xml:space="preserve">ωz6</ml:id>
+						<ml:apply>
+							<ml:mult style="auto-select"/>
+							<ml:real>2</ml:real>
+							<ml:id xml:space="preserve">π</ml:id>
+						</ml:apply>
+					</ml:apply>
+				</ml:define>
+			</math>
+			<rendering item-idref="31"/>
+		</region>
+		<region region-id="50" left="144" top="1257" width="60" height="12.75" align-x="161.25" align-y="1266" show-border="false" show-highlight="false" is-protected="true" z-order="0" background-color="inherit" tag="">
+			<math optimize="false" disable-calc="false">
+				<ml:eval placeholderMultiplicationStyle="default" xmlns:ml="http://schemas.mathsoft.com/math30">
+					<ml:id xml:space="preserve">fz6</ml:id>
+					<result xmlns="http://schemas.mathsoft.com/math30">
+						<ml:real>664.91871278365352</ml:real>
+					</result>
+				</ml:eval>
+			</math>
+			<rendering item-idref="32"/>
+		</region>
+		<region region-id="51" left="78" top="1287" width="67.5" height="12.75" align-x="105.75" align-y="1296" show-border="false" show-highlight="false" is-protected="true" z-order="0" background-color="inherit" tag="">
+			<math optimize="false" disable-calc="false">
+				<ml:define xmlns:ml="http://schemas.mathsoft.com/math30">
+					<ml:id xml:space="preserve">A6_z</ml:id>
+					<ml:apply>
+						<ml:id xml:space="preserve">A6</ml:id>
+						<ml:id xml:space="preserve">fz6</ml:id>
+					</ml:apply>
+				</ml:define>
+			</math>
+			<rendering item-idref="33"/>
+		</region>
+		<region region-id="53" left="180" top="1287" width="64.5" height="12.75" align-x="206.25" align-y="1296" show-border="false" show-highlight="false" is-protected="true" z-order="0" background-color="inherit" tag="">
+			<math optimize="false" disable-calc="false">
+				<ml:eval placeholderMultiplicationStyle="default" xmlns:ml="http://schemas.mathsoft.com/math30">
+					<ml:id xml:space="preserve">A6_z</ml:id>
+					<result xmlns="http://schemas.mathsoft.com/math30">
+						<ml:real>31.701678037323788</ml:real>
+					</result>
+				</ml:eval>
+			</math>
+			<rendering item-idref="34"/>
+		</region>
+		<region region-id="52" left="78" top="1311" width="66" height="12.75" align-x="105" align-y="1320" show-border="false" show-highlight="false" is-protected="true" z-order="0" background-color="inherit" tag="">
+			<math optimize="false" disable-calc="false">
+				<ml:define xmlns:ml="http://schemas.mathsoft.com/math30">
+					<ml:id xml:space="preserve">ϕ6_z</ml:id>
+					<ml:apply>
+						<ml:id xml:space="preserve">ϕ6</ml:id>
+						<ml:id xml:space="preserve">fz6</ml:id>
+					</ml:apply>
+				</ml:define>
+			</math>
+			<rendering item-idref="35"/>
+		</region>
+		<region region-id="54" left="180" top="1311" width="52.5" height="12.75" align-x="205.5" align-y="1320" show-border="false" show-highlight="false" is-protected="true" z-order="0" background-color="inherit" tag="">
+			<math optimize="false" disable-calc="false">
+				<ml:eval placeholderMultiplicationStyle="default" xmlns:ml="http://schemas.mathsoft.com/math30">
+					<ml:id xml:space="preserve">ϕ6_z</ml:id>
+					<result xmlns="http://schemas.mathsoft.com/math30">
+						<ml:real>135</ml:real>
+					</result>
+				</ml:eval>
+			</math>
+			<rendering item-idref="36"/>
+		</region>
+		<region region-id="55" left="54" top="1364.25" width="141.75" height="12" align-x="67.5" align-y="1374" show-border="false" show-highlight="false" is-protected="true" z-order="0" background-color="inherit" tag="">
+			<text use-page-width="false" push-down="false" lock-width="true">
+				<p style="Normal" margin-left="inherit" margin-right="inherit" text-indent="inherit" text-align="inherit" list-style-type="inherit" tabs="inherit">отклик в непрерывном времени</p>
+			</text>
+		</region>
+		<region region-id="56" left="66" top="1389" width="26.25" height="12.75" align-x="79.5" align-y="1398" show-border="false" show-highlight="false" is-protected="true" z-order="0" background-color="inherit" tag="">
+			<math optimize="false" disable-calc="false">
+				<ml:provenance expr-id="1" xmlns:ml="http://schemas.mathsoft.com/math30">
+					<originRef doc-id="D13E3F31-D5F5-4D85-9BDC-DEB9D7CC94D4" version-id="EAF89C8D-67D9-4D21-9314-563CCC7F5AA9" branch-id="00000000-0000-0000-0000-000000000000" revision-num="6" is-modified="false" region-id="0" href="C:\Users\yorha\Desktop\ТАУ 2 и 3\ТАУ 2 лаба\Чувашев Автоматизация 6 лаба Звенья.xmcd" xmlns="http://schemas.mathsoft.com/provenance10">
+						<hash>96f9480962372e3fdd3dcfe797ced6f1</hash>
+					</originRef>
+					<parentRef doc-id="D13E3F31-D5F5-4D85-9BDC-DEB9D7CC94D4" version-id="EAF89C8D-67D9-4D21-9314-563CCC7F5AA9" branch-id="00000000-0000-0000-0000-000000000000" revision-num="6" is-modified="false" region-id="0" href="C:\Users\yorha\Desktop\ТАУ 2 и 3\ТАУ 2 лаба\Чувашев Автоматизация 6 лаба Звенья.xmcd" xmlns="http://schemas.mathsoft.com/provenance10">
+						<hash>96f9480962372e3fdd3dcfe797ced6f1</hash>
+					</parentRef>
+					<comment xmlns="http://schemas.mathsoft.com/provenance10"/>
+					<originComment xmlns="http://schemas.mathsoft.com/provenance10"/>
+					<contentHash xmlns="http://schemas.mathsoft.com/provenance10">d5b0d17a28291ccf4037f311ab782c01</contentHash>
+					<ml:define>
+						<ml:id xml:space="preserve">U</ml:id>
+						<ml:real>1</ml:real>
+					</ml:define>
+				</ml:provenance>
+			</math>
+			<rendering item-idref="37">
+				<element-image-map>
+					<box left="1.5" top="0.75" width="24.75" height="11.25" expr-idref="1" xmlns="http://schemas.mathsoft.com/worksheet30"/>
+				</element-image-map>
+			</rendering>
+		</region>
+		<region region-id="72" left="66" top="1407" width="79.5" height="12.75" align-x="75.75" align-y="1416" show-border="false" show-highlight="false" is-protected="true" z-order="0" background-color="inherit" tag="">
+			<math optimize="false" disable-calc="false">
+				<ml:define xmlns:ml="http://schemas.mathsoft.com/math30">
+					<ml:id xml:space="preserve">t</ml:id>
+					<ml:range>
+						<ml:sequence>
+							<ml:real>0</ml:real>
+							<ml:real>0.00001</ml:real>
+						</ml:sequence>
+						<ml:real>0.01</ml:real>
+					</ml:range>
+				</ml:define>
+			</math>
+			<rendering item-idref="38"/>
+		</region>
+		<region region-id="60" left="582" top="1412.25" width="85.5" height="33.75" align-x="596.25" align-y="1428" show-border="false" show-highlight="false" is-protected="true" z-order="0" background-color="inherit" tag="">
+			<math optimize="false" disable-calc="false">
+				<ml:provenance expr-id="1" xmlns:ml="http://schemas.mathsoft.com/math30">
+					<originRef doc-id="E945E2ED-52E5-4CED-AC82-EBE50A631137" version-id="672F1222-27E3-4C61-BE0D-AE9EBDFD1924" branch-id="00000000-0000-0000-0000-000000000000" revision-num="535742380" is-modified="true" region-id="0" href="C:\Windows\TEMP\897d6b45-6e98-477e-a157-0662558bba86_RitaMathcad.zip.a86\RitaMathcad\2_6.xmcd" xmlns="http://schemas.mathsoft.com/provenance10">
+						<hash/>
+					</originRef>
+					<parentRef doc-id="D13E3F31-D5F5-4D85-9BDC-DEB9D7CC94D4" version-id="EAF89C8D-67D9-4D21-9314-563CCC7F5AA9" branch-id="00000000-0000-0000-0000-000000000000" revision-num="6" is-modified="false" region-id="0" href="C:\Users\yorha\Desktop\ТАУ 2 и 3\ТАУ 2 лаба\Чувашев Автоматизация 6 лаба Звенья.xmcd" xmlns="http://schemas.mathsoft.com/provenance10">
+						<hash>96f9480962372e3fdd3dcfe797ced6f1</hash>
+					</parentRef>
+					<comment xmlns="http://schemas.mathsoft.com/provenance10"/>
+					<originComment xmlns="http://schemas.mathsoft.com/provenance10"/>
+					<contentHash xmlns="http://schemas.mathsoft.com/provenance10">0191606e23716a5d810ca1e8ff6a255a</contentHash>
+					<ml:apply>
+						<ml:mult/>
+						<ml:apply>
+							<ml:div/>
+							<ml:real>1</ml:real>
+							<ml:apply>
+								<ml:pow/>
+								<ml:id xml:space="preserve">p</ml:id>
+								<ml:real>2</ml:real>
+							</ml:apply>
+						</ml:apply>
+						<ml:parens>
+							<ml:apply>
+								<ml:div/>
+								<ml:apply>
+									<ml:neg/>
+									<ml:parens>
+										<ml:apply>
+											<ml:plus/>
+											<ml:apply>
+												<ml:mult/>
+												<ml:apply>
+													<ml:mult/>
+													<ml:id xml:space="preserve">p</ml:id>
+													<ml:id xml:space="preserve">R2</ml:id>
+												</ml:apply>
+												<ml:id xml:space="preserve">C</ml:id>
+											</ml:apply>
+											<ml:real>1</ml:real>
+										</ml:apply>
+									</ml:parens>
+								</ml:apply>
+								<ml:apply>
+									<ml:mult/>
+									<ml:apply>
+										<ml:mult/>
+										<ml:id xml:space="preserve">p</ml:id>
+										<ml:id xml:space="preserve">R1</ml:id>
+									</ml:apply>
+									<ml:id xml:space="preserve">C</ml:id>
+								</ml:apply>
+							</ml:apply>
+						</ml:parens>
+					</ml:apply>
+				</ml:provenance>
+			</math>
+			<rendering item-idref="39">
+				<element-image-map>
+					<box left="1.5" top="0.75" width="84" height="32.25" expr-idref="1" xmlns="http://schemas.mathsoft.com/worksheet30"/>
+				</element-image-map>
+			</rendering>
+		</region>
+		<region region-id="61" left="198" top="1430.25" width="81" height="27.75" align-x="207.75" align-y="1446" show-border="false" show-highlight="false" is-protected="true" z-order="0" background-color="inherit" tag="">
+			<math optimize="false" disable-calc="false">
+				<ml:provenance expr-id="1" xmlns:ml="http://schemas.mathsoft.com/math30">
+					<originRef doc-id="E945E2ED-52E5-4CED-AC82-EBE50A631137" version-id="672F1222-27E3-4C61-BE0D-AE9EBDFD1924" branch-id="00000000-0000-0000-0000-000000000000" revision-num="535742100" is-modified="true" region-id="0" href="C:\Windows\TEMP\897d6b45-6e98-477e-a157-0662558bba86_RitaMathcad.zip.a86\RitaMathcad\2_6.xmcd" xmlns="http://schemas.mathsoft.com/provenance10">
+						<hash/>
+					</originRef>
+					<parentRef doc-id="D13E3F31-D5F5-4D85-9BDC-DEB9D7CC94D4" version-id="EAF89C8D-67D9-4D21-9314-563CCC7F5AA9" branch-id="00000000-0000-0000-0000-000000000000" revision-num="6" is-modified="false" region-id="0" href="C:\Users\yorha\Desktop\ТАУ 2 и 3\ТАУ 2 лаба\Чувашев Автоматизация 6 лаба Звенья.xmcd" xmlns="http://schemas.mathsoft.com/provenance10">
+						<hash>96f9480962372e3fdd3dcfe797ced6f1</hash>
+					</parentRef>
+					<comment xmlns="http://schemas.mathsoft.com/provenance10"/>
+					<originComment xmlns="http://schemas.mathsoft.com/provenance10"/>
+					<contentHash xmlns="http://schemas.mathsoft.com/provenance10">15459932f42d4d7db9ad2b32d7a1e438</contentHash>
+					<ml:apply>
+						<ml:mult/>
+						<ml:apply>
+							<ml:div/>
+							<ml:real>1</ml:real>
+							<ml:id xml:space="preserve">p</ml:id>
+						</ml:apply>
+						<ml:parens>
+							<ml:apply>
+								<ml:div/>
+								<ml:apply>
+									<ml:neg/>
+									<ml:parens>
+										<ml:apply>
+											<ml:plus/>
+											<ml:apply>
+												<ml:mult/>
+												<ml:apply>
+													<ml:mult/>
+													<ml:id xml:space="preserve">p</ml:id>
+													<ml:id xml:space="preserve">R2</ml:id>
+												</ml:apply>
+												<ml:id xml:space="preserve">C</ml:id>
+											</ml:apply>
+											<ml:real>1</ml:real>
+										</ml:apply>
+									</ml:parens>
+								</ml:apply>
+								<ml:apply>
+									<ml:mult/>
+									<ml:apply>
+										<ml:mult/>
+										<ml:id xml:space="preserve">p</ml:id>
+										<ml:id xml:space="preserve">R1</ml:id>
+									</ml:apply>
+									<ml:id xml:space="preserve">C</ml:id>
+								</ml:apply>
+							</ml:apply>
+						</ml:parens>
+					</ml:apply>
+				</ml:provenance>
+			</math>
+			<rendering item-idref="40">
+				<element-image-map>
+					<box left="1.5" top="0.75" width="79.5" height="26.25" expr-idref="1" xmlns="http://schemas.mathsoft.com/worksheet30"/>
+				</element-image-map>
+			</rendering>
+		</region>
+		<region region-id="62" left="594" top="1454.25" width="61.5" height="33.75" align-x="624" align-y="1476" show-border="false" show-highlight="false" is-protected="true" z-order="0" background-color="inherit" tag="">
+			<math optimize="false" disable-calc="false">
+				<ml:provenance expr-id="1" xmlns:ml="http://schemas.mathsoft.com/math30">
+					<originRef doc-id="E945E2ED-52E5-4CED-AC82-EBE50A631137" version-id="672F1222-27E3-4C61-BE0D-AE9EBDFD1924" branch-id="00000000-0000-0000-0000-000000000000" revision-num="535742180" is-modified="true" region-id="0" href="C:\Windows\TEMP\897d6b45-6e98-477e-a157-0662558bba86_RitaMathcad.zip.a86\RitaMathcad\2_6.xmcd" xmlns="http://schemas.mathsoft.com/provenance10">
+						<hash/>
+					</originRef>
+					<parentRef doc-id="D13E3F31-D5F5-4D85-9BDC-DEB9D7CC94D4" version-id="EAF89C8D-67D9-4D21-9314-563CCC7F5AA9" branch-id="00000000-0000-0000-0000-000000000000" revision-num="6" is-modified="false" region-id="0" href="C:\Users\yorha\Desktop\ТАУ 2 и 3\ТАУ 2 лаба\Чувашев Автоматизация 6 лаба Звенья.xmcd" xmlns="http://schemas.mathsoft.com/provenance10">
+						<hash>96f9480962372e3fdd3dcfe797ced6f1</hash>
+					</parentRef>
+					<comment xmlns="http://schemas.mathsoft.com/provenance10"/>
+					<originComment xmlns="http://schemas.mathsoft.com/provenance10"/>
+					<contentHash xmlns="http://schemas.mathsoft.com/provenance10">9c290736faf1db0fe4fdb01a27e05e79</contentHash>
+					<ml:apply>
+						<ml:neg/>
+						<ml:apply>
+							<ml:div/>
+							<ml:apply>
+								<ml:plus/>
+								<ml:apply>
+									<ml:pow/>
+									<ml:id xml:space="preserve">t</ml:id>
+									<ml:real>2</ml:real>
+								</ml:apply>
+								<ml:apply>
+									<ml:mult/>
+									<ml:apply>
+										<ml:mult/>
+										<ml:apply>
+											<ml:mult/>
+											<ml:real>2</ml:real>
+											<ml:id xml:space="preserve">C</ml:id>
+										</ml:apply>
+										<ml:id xml:space="preserve">R2</ml:id>
+									</ml:apply>
+									<ml:id xml:space="preserve">t</ml:id>
+								</ml:apply>
+							</ml:apply>
+							<ml:apply>
+								<ml:mult/>
+								<ml:apply>
+									<ml:mult/>
+									<ml:real>2</ml:real>
+									<ml:id xml:space="preserve">C</ml:id>
+								</ml:apply>
+								<ml:id xml:space="preserve">R1</ml:id>
+							</ml:apply>
+						</ml:apply>
+					</ml:apply>
+				</ml:provenance>
+			</math>
+			<rendering item-idref="41">
+				<element-image-map>
+					<box left="1.5" top="0.75" width="60" height="32.25" expr-idref="1" xmlns="http://schemas.mathsoft.com/worksheet30"/>
+				</element-image-map>
+			</rendering>
+		</region>
+		<region region-id="63" left="216" top="1472.25" width="43.5" height="27.75" align-x="237" align-y="1488" show-border="false" show-highlight="false" is-protected="true" z-order="0" background-color="inherit" tag="">
+			<math optimize="false" disable-calc="false">
+				<ml:provenance expr-id="1" xmlns:ml="http://schemas.mathsoft.com/math30">
+					<originRef doc-id="E945E2ED-52E5-4CED-AC82-EBE50A631137" version-id="672F1222-27E3-4C61-BE0D-AE9EBDFD1924" branch-id="00000000-0000-0000-0000-000000000000" revision-num="535742260" is-modified="true" region-id="0" href="C:\Windows\TEMP\897d6b45-6e98-477e-a157-0662558bba86_RitaMathcad.zip.a86\RitaMathcad\2_6.xmcd" xmlns="http://schemas.mathsoft.com/provenance10">
+						<hash/>
+					</originRef>
+					<parentRef doc-id="D13E3F31-D5F5-4D85-9BDC-DEB9D7CC94D4" version-id="EAF89C8D-67D9-4D21-9314-563CCC7F5AA9" branch-id="00000000-0000-0000-0000-000000000000" revision-num="6" is-modified="false" region-id="0" href="C:\Users\yorha\Desktop\ТАУ 2 и 3\ТАУ 2 лаба\Чувашев Автоматизация 6 лаба Звенья.xmcd" xmlns="http://schemas.mathsoft.com/provenance10">
+						<hash>96f9480962372e3fdd3dcfe797ced6f1</hash>
+					</parentRef>
+					<comment xmlns="http://schemas.mathsoft.com/provenance10"/>
+					<originComment xmlns="http://schemas.mathsoft.com/provenance10"/>
+					<contentHash xmlns="http://schemas.mathsoft.com/provenance10">de9a3cd744f2ef8fa5b8ec23bc5611f5</contentHash>
+					<ml:apply>
+						<ml:neg/>
+						<ml:apply>
+							<ml:div/>
+							<ml:apply>
+								<ml:plus/>
+								<ml:id xml:space="preserve">t</ml:id>
+								<ml:apply>
+									<ml:mult/>
+									<ml:id xml:space="preserve">C</ml:id>
+									<ml:id xml:space="preserve">R2</ml:id>
+								</ml:apply>
+							</ml:apply>
+							<ml:apply>
+								<ml:mult/>
+								<ml:id xml:space="preserve">C</ml:id>
+								<ml:id xml:space="preserve">R1</ml:id>
+							</ml:apply>
+						</ml:apply>
+					</ml:apply>
+				</ml:provenance>
+			</math>
+			<rendering item-idref="42">
+				<element-image-map>
+					<box left="1.5" top="0.75" width="42" height="26.25" expr-idref="1" xmlns="http://schemas.mathsoft.com/worksheet30"/>
+				</element-image-map>
+			</rendering>
+		</region>
+		<region region-id="64" left="570" top="1496.25" width="104.25" height="33.75" align-x="595.5" align-y="1518" show-border="false" show-highlight="false" is-protected="true" z-order="0" background-color="inherit" tag="">
+			<math optimize="false" disable-calc="false">
+				<ml:provenance expr-id="1" xmlns:ml="http://schemas.mathsoft.com/math30">
+					<originRef doc-id="E945E2ED-52E5-4CED-AC82-EBE50A631137" version-id="672F1222-27E3-4C61-BE0D-AE9EBDFD1924" branch-id="00000000-0000-0000-0000-000000000000" revision-num="535742660" is-modified="true" region-id="0" href="C:\Windows\TEMP\897d6b45-6e98-477e-a157-0662558bba86_RitaMathcad.zip.a86\RitaMathcad\2_6.xmcd" xmlns="http://schemas.mathsoft.com/provenance10">
+						<hash/>
+					</originRef>
+					<parentRef doc-id="D13E3F31-D5F5-4D85-9BDC-DEB9D7CC94D4" version-id="EAF89C8D-67D9-4D21-9314-563CCC7F5AA9" branch-id="00000000-0000-0000-0000-000000000000" revision-num="6" is-modified="false" region-id="0" href="C:\Users\yorha\Desktop\ТАУ 2 и 3\ТАУ 2 лаба\Чувашев Автоматизация 6 лаба Звенья.xmcd" xmlns="http://schemas.mathsoft.com/provenance10">
+						<hash>96f9480962372e3fdd3dcfe797ced6f1</hash>
+					</parentRef>
+					<comment xmlns="http://schemas.mathsoft.com/provenance10"/>
+					<originComment xmlns="http://schemas.mathsoft.com/provenance10"/>
+					<contentHash xmlns="http://schemas.mathsoft.com/provenance10">ed55bc5cfe80ecece3fa37e3ffd88ba7</contentHash>
+					<ml:define>
+						<ml:function>
+							<ml:id xml:space="preserve">x2</ml:id>
+							<ml:boundVars>
+								<ml:id xml:space="preserve">t</ml:id>
+							</ml:boundVars>
+						</ml:function>
+						<ml:apply>
+							<ml:mult/>
+							<ml:id xml:space="preserve">U</ml:id>
+							<ml:apply>
+								<ml:neg/>
+								<ml:apply>
+									<ml:div/>
+									<ml:apply>
+										<ml:plus/>
+										<ml:apply>
+											<ml:pow/>
+											<ml:id xml:space="preserve">t</ml:id>
+											<ml:real>2</ml:real>
+										</ml:apply>
+										<ml:apply>
+											<ml:mult/>
+											<ml:apply>
+												<ml:mult/>
+												<ml:apply>
+													<ml:mult/>
+													<ml:real>2</ml:real>
+													<ml:id xml:space="preserve">C</ml:id>
+												</ml:apply>
+												<ml:id xml:space="preserve">R2</ml:id>
+											</ml:apply>
+											<ml:id xml:space="preserve">t</ml:id>
+										</ml:apply>
+									</ml:apply>
+									<ml:apply>
+										<ml:mult/>
+										<ml:apply>
+											<ml:mult/>
+											<ml:real>2</ml:real>
+											<ml:id xml:space="preserve">C</ml:id>
+										</ml:apply>
+										<ml:id xml:space="preserve">R1</ml:id>
+									</ml:apply>
+								</ml:apply>
+							</ml:apply>
+						</ml:apply>
+					</ml:define>
+				</ml:provenance>
+			</math>
+			<rendering item-idref="43">
+				<element-image-map>
+					<box left="1.5" top="0.75" width="102.75" height="32.25" expr-idref="1" xmlns="http://schemas.mathsoft.com/worksheet30"/>
+				</element-image-map>
+			</rendering>
+		</region>
+		<region region-id="65" left="192" top="1508.25" width="81.75" height="27.75" align-x="213" align-y="1524" show-border="false" show-highlight="false" is-protected="true" z-order="0" background-color="inherit" tag="">
+			<math optimize="false" disable-calc="false">
+				<ml:provenance expr-id="1" xmlns:ml="http://schemas.mathsoft.com/math30">
+					<originRef doc-id="E945E2ED-52E5-4CED-AC82-EBE50A631137" version-id="672F1222-27E3-4C61-BE0D-AE9EBDFD1924" branch-id="00000000-0000-0000-0000-000000000000" revision-num="535742100" is-modified="true" region-id="0" href="C:\Windows\TEMP\897d6b45-6e98-477e-a157-0662558bba86_RitaMathcad.zip.a86\RitaMathcad\2_6.xmcd" xmlns="http://schemas.mathsoft.com/provenance10">
+						<hash/>
+					</originRef>
+					<parentRef doc-id="D13E3F31-D5F5-4D85-9BDC-DEB9D7CC94D4" version-id="EAF89C8D-67D9-4D21-9314-563CCC7F5AA9" branch-id="00000000-0000-0000-0000-000000000000" revision-num="6" is-modified="false" region-id="0" href="C:\Users\yorha\Desktop\ТАУ 2 и 3\ТАУ 2 лаба\Чувашев Автоматизация 6 лаба Звенья.xmcd" xmlns="http://schemas.mathsoft.com/provenance10">
+						<hash>96f9480962372e3fdd3dcfe797ced6f1</hash>
+					</parentRef>
+					<comment xmlns="http://schemas.mathsoft.com/provenance10"/>
+					<originComment xmlns="http://schemas.mathsoft.com/provenance10"/>
+					<contentHash xmlns="http://schemas.mathsoft.com/provenance10">339f3d013d3195eb51d9f46aff9a682a</contentHash>
+					<ml:define>
+						<ml:function>
+							<ml:id xml:space="preserve">x</ml:id>
+							<ml:boundVars>
+								<ml:id xml:space="preserve">t</ml:id>
+							</ml:boundVars>
+						</ml:function>
+						<ml:apply>
+							<ml:mult/>
+							<ml:id xml:space="preserve">U</ml:id>
+							<ml:apply>
+								<ml:neg/>
+								<ml:apply>
+									<ml:div/>
+									<ml:apply>
+										<ml:plus/>
+										<ml:id xml:space="preserve">t</ml:id>
+										<ml:apply>
+											<ml:mult/>
+											<ml:id xml:space="preserve">C</ml:id>
+											<ml:id xml:space="preserve">R2</ml:id>
+										</ml:apply>
+									</ml:apply>
+									<ml:apply>
+										<ml:mult/>
+										<ml:id xml:space="preserve">C</ml:id>
+										<ml:id xml:space="preserve">R1</ml:id>
+									</ml:apply>
+								</ml:apply>
+							</ml:apply>
+						</ml:apply>
+					</ml:define>
+				</ml:provenance>
+			</math>
+			<rendering item-idref="44">
+				<element-image-map>
+					<box left="1.5" top="0.75" width="80.25" height="26.25" expr-idref="1" xmlns="http://schemas.mathsoft.com/worksheet30"/>
+				</element-image-map>
+			</rendering>
+		</region>
+		<region region-id="66" left="954" top="1562.25" width="114.75" height="12" align-x="979.5" align-y="1572" show-border="false" show-highlight="false" is-protected="true" z-order="0" background-color="inherit" tag="">
+			<text use-page-width="false" push-down="false" lock-width="true">
+				<p style="Normal" margin-left="inherit" margin-right="inherit" text-indent="inherit" text-align="inherit" list-style-type="inherit" tabs="inherit">Импульсное воздействие</p>
+			</text>
+		</region>
+		<region region-id="67" left="144" top="1568.25" width="166.5" height="12" align-x="170.25" align-y="1578" show-border="false" show-highlight="false" is-protected="true" z-order="0" background-color="inherit" tag="">
+			<text use-page-width="false" push-down="false" lock-width="true">
+				<p style="Normal" margin-left="inherit" margin-right="inherit" text-indent="inherit" text-align="inherit" list-style-type="inherit" tabs="inherit">Единичное ступенчатое воздействие</p>
+			</text>
+		</region>
+		<region region-id="68" left="582" top="1568.25" width="102.75" height="12" align-x="607.5" align-y="1578" show-border="false" show-highlight="false" is-protected="true" z-order="0" background-color="inherit" tag="">
+			<text use-page-width="false" push-down="false" lock-width="true">
+				<p style="Normal" margin-left="inherit" margin-right="inherit" text-indent="inherit" text-align="inherit" list-style-type="inherit" tabs="inherit">Линейное воздействие</p>
+			</text>
+		</region>
+		<region region-id="69" left="54" top="1590" width="346.5" height="192.75" align-x="54" align-y="1590" show-border="false" show-highlight="false" is-protected="true" z-order="0" background-color="inherit" tag="">
+			<plot disable-calc="false" item-idref="45"/>
+			<rendering item-idref="46"/>
+		</region>
+		<region region-id="70" left="942" top="1596" width="369" height="141.75" align-x="942" align-y="1596" show-border="false" show-highlight="false" is-protected="true" z-order="0" background-color="inherit" tag="">
+			<plot disable-calc="false" item-idref="47"/>
+			<rendering item-idref="48"/>
+		</region>
+		<region region-id="71" left="426" top="1602" width="387" height="165.75" align-x="426" align-y="1602" show-border="false" show-highlight="false" is-protected="true" z-order="0" background-color="inherit" tag="">
+			<plot disable-calc="false" item-idref="49"/>
+			<rendering item-idref="50"/>
+		</region>
+	</regions>
+	<binaryContent>
+		<item item-id="1" content-encoding="gzip">H4sIAAAAAAAA/4yQwW7CMAyG7aZbS9etu3AhSOUZeIIdENph2iT2ACiUAkVUTF2ROPLm3W8n
+u+w0R3b+Ot/vRsmJiJGfyEy1QS228/W+c1+H9e7cta5PSGKMHGl74XqnLZog07b62Bzrqvet
+ld8omqGYMF+8hWr5yty1+V7q6FjZKfKNA+tjwCKe/r/7OzzpO1fV84XRIxvAkp+JLQ+imG0E
+U8kRWwNryYZtPEgnBkMDxB2Y2wuO7oURV6IMRCqMwCOZI/YMjNofwKg9B6P2R/0XxJMyEIUw
+AvvrFu+Xtu6ayp38g6R67VfklhosE14uC6/5J3IpPwAAAP//AwARvY6sxgEAAA==</item>
+		<item item-id="2">iVBORw0KGgoAAAANSUhEUgAAACMAAAARCAYAAABXaxX/AAAAAXNSR0IArs4c6QAAAARnQU1B
+AACxjwv8YQUAAAAJcEhZcwAADsMAAA7DAcdvqGQAAAC+SURBVEhL7ZThDYQgDEa/uTpQ57gR
+Og3LMMx3ATmo3uGp0eAPX2IsGtpXAcEbgeWDkTwyPcbKRKMABIQWh8oEapGYpHSgTFBCQxlE
+msDJpJdiDCYEQLHI6OLfpO7AmnMHObebGLTKTElr4bKWLVau1yudlRyzq2OaZHyTTqatW57a
+i0/kQpn9X2Z9z/QENskcYXGaxD4yrTMNPi4brdvh8Q2cuc9/5psqg9fc69/4CnKFVMgX2zK+
+gipz5H42b+n/bAGU8FvgAAAAAElFTkSuQmCC</item>
+		<item item-id="3">iVBORw0KGgoAAAANSUhEUgAAACEAAAARCAYAAABTnsXCAAAAAXNSR0IArs4c6QAAAARnQU1B
+AACxjwv8YQUAAAAJcEhZcwAADsMAAA7DAcdvqGQAAACjSURBVEhL7ZRBDoQgDEV7rh6o5+lp
+uEwP8w1gh8YZjJFM6sKXuECUPj9FwgOg440MXgknRcKUQUQgYqhlSJhCamWXkZIgESkCVgsS
+puAWT4G0qKhZ/qY/M52+hEG1L7BLhMIkaFNFPns2x6Ds7x2uU8NRb5LEZPwHeoPKqsTdJJya
+yLLEInXLx+mIX1R7IoxZ8e1xvzHHP2KklXtEd14J5xESG/tiJci13QrlAAAAAElFTkSuQmCC</item>
+		<item item-id="4">iVBORw0KGgoAAAANSUhEUgAAAGsAAAAZCAYAAAA2VdDGAAAAAXNSR0IArs4c6QAAAARnQU1B
+AACxjwv8YQUAAAAJcEhZcwAADsMAAA7DAcdvqGQAAAH0SURBVGhD7ZiLDcQgCIady4Gcx2lc
+xmG4+KhVhNbmvJ4mfMkltQEVf0R7CoRtUPiFsC4i1kaIWBshYi2MtxqUUqCUButFrHXxFkxQ
+6BDNOBFrC5wBbb2ItT4erHXxScRaGW9BxzNLyc7ahXhmaSti7YEDI2JtQnvB8GB1qo3Nz6SD
+rea4Rv4WB0YZ+PUomDa2lM3p8nzP6LqQduVsSt9TxQ7pUO2sJNg5VxMN635LB3iwqQShzkm/
+BRlbXMT7pCF9CWi7Kt6b8XixcjtsvxoyMybiTJsg3+HBmi93R0ha/I6A9CXo7Jr+sQYtrFgp
+C/oM7wbrCJnCD3hJyCxcekIw2oLLWRmS58hQnEg9E8SK69KvA4b27cF2uB2SlYurEwvXSQzu
+nIc5Bx/1nYQvwuTafj7zJSMxQ6yx3c75YrBdaNfiPBIr9pOzmXLBg80ETzy/PEXhnlsHPkmY
+mA642Np50ZWj9x2zwzE/F+vCCQ/Gc7FojD+eeH5JC8SKVTNnZ5HzQnC+mM5uxpk1mhkzIfvm
+BHpRrF+Wwe42eLH7ye+skkX5+l4uGqXN7w5O5CG6yZ7zMq5+zkFfziPwQCw2toELBuuL4Ozy
+WUxd6GqW+wdjJItfZfDq/gbLifWvj2KSoVL7HguKFQil59+L9J+/vK5YVCyB4gOEH3OaMO6O
+mQAAAABJRU5ErkJggg==</item>
+		<item item-id="5">iVBORw0KGgoAAAANSUhEUgAAAHIAAAAZCAYAAADt7nrkAAAAAXNSR0IArs4c6QAAAARnQU1B
+AACxjwv8YQUAAAAJcEhZcwAADsMAAA7DAcdvqGQAAAJbSURBVGhD7ZiNjcMgDIWZKwMxD9Ow
+DMNwMhB+jO2QXtKGiE+qdKENefgZm5zyi1eg8MBiTpaRL2EZ+RKWkZPizOaVUl6pzRu3jJwT
+Z7wG93ZDtV1GTo/VfjNuGTk3zhtjw1/LyFlxxm+hR6q1I99A6JGbWUbOj/V6GfkC2sOO82aL
+9bb56NhI+9/Ed5f7sF4r7eun38l+hI/EDB9fXolLE6792/y+F3uZRKsjD6ZeWGJez7n/vtqR
+UVBZj27EOaPzRFarUJdlWZ8CJt6dKIUclDqAIXgjiQRaccLXVGsJc/LrInV09/OaeCPTNZlF
+B5P+B0gSNi7DOG/0eKKROwESGY81CPHZaeJ0nKCdjkYD9qeFNTJmCPNgEMjuyJil3ANFqHlz
+Jqfs77KW4gIjQzyY9QPJJA3VidWUyi58l3qZBNaBryHJuTk6I3HtJRkQ1c1Xf5i5sfBcusIn
+ZXYo+UKAA1cYKVeHeI/2Fr5PfYz+7VH5LWAdcF3H+ZSRYR4IFt4ZmbOHgXGw8DTY9hZ8nRES
+50AvDmA9XvS0lQZr5YIczxZJW9ZBVy2sY/QZAG2kcJOFLMSDJEJg8QoSWHgaHDSy5podSepJ
+4HvIeDWtQu5xAJ7zkh5JZQ08qMxb/gN/Fd1C4uDPjJRKa6uDOch0hx1hPlIHOrUKlYV8j8yZ
+lV5BoCdt3e4ihAeOBbN0YmtdEJDqWljUKSPzGnGlODjsANW9dYLX/TKYg+NKwelI8/Hxjjzu
+PzviLvgmh68fz+JxRrJl6ps0JXEOHmgkAGXtV4GERPrVsz/noUYuzvIHsI7cl5rXZYcAAAAA
+SUVORK5CYII=</item>
+		<item item-id="6">iVBORw0KGgoAAAANSUhEUgAAAI8AAAAZCAYAAAAIXH3NAAAAAXNSR0IArs4c6QAAAARnQU1B
+AACxjwv8YQUAAAAJcEhZcwAADsMAAA7DAcdvqGQAAAKWSURBVGhD7ZqLjeUgDEVTFwVRx5RA
+NTSTYliZX4wx4DB5o52Mj/S0ARHkz8UQZo+gKJsctENRpKh4lG1UPMo2Kh5FjrfhOI74s17F
+o0g5XTDGhbM8H1bFo8g4nQnGRelEvD1UPIoMKh5oq3gUGfG8Y4OvTa08f5wzOJMOwN0PTsSE
+KJg6RiuPsgMcmK1X8Sg3QdtXJ554EMKly9v4Tf8ZfLBoH30DMX41YD7Y8nk7BW8fJqBzKUIy
+5qK1o3YGI3y/o9zxIH8a8aQ9DSUzv0BteAYQzoYT/zF14eGA5TuRWQhPZ2scYg4YwUnGFFg7
+cLwFNkm4xBMnZJL5ocoDAXhu3jM4Ow7m97g3N7viYRHSvhGSxArGdHY0NqQqJjVpRBVPUuvc
+oBZQ8qYB+LayAM4ZF3xeNXCnUFYQvl/gESa4LpBke786OYRzZ7qkpd7gDLMwObjYUARjqB20
+DYt3Hdc5VTyrUjjm3uceQB0pQqxCyXvz9bwStSTBSDBlvrgtr5Iqmfui9y0hrrTerpMqGEPt
+gDa9IV7NsaKtPFviuQ91JHdeIhk9ty+MRTvyg27NtF3ZmDtDk4b7L59HVVtywKZj+LmoHTTm
+j4pnuApPF2zXiZkEmnqUoY7kTl4wQ/FghNWBioW2WYRzZ2jScH/nM8HblZ+yMUBnxyfPPED3
+tdWp/Bk6x1InL5iXiGe1bcF7V275BSsZU+jtIF9bD+S1u+dpr6BnSePLpYjO+Kt6WY+fcxAm
+VSwhSTCukOAXak8DKZk7g/6/S2vv/MDcxhx++JM6xWE4hmNkR55v+u4NOvH8FKuV+CrufKr/
+Iqp4jq9WR6v293nfJSGLaNv9nURFgDCwOCTtZ4By/s7AJt735xdMFc/Ov8rf5h8X0NgA6pQc
+GAAAAABJRU5ErkJggg==</item>
+		<item item-id="7">iVBORw0KGgoAAAANSUhEUgAAAD0AAAAZCAYAAACCXybJAAAAAXNSR0IArs4c6QAAAARnQU1B
+AACxjwv8YQUAAAAJcEhZcwAADsMAAA7DAcdvqGQAAAFVSURBVFhH7ZaLjcMgDIaZi4E8j6fx
+MgzjExATMJCoDT1x9f1SlUJIwucnjg3K6QkL+oe2IlPQAT17DJagicE5W9AEwGjK0wEZyVR4
+B0ZADqZympAxEtuBDozesXPqp5d9s5SnlUWA2jmfc2InRYC8z2aSfWLwJaTb24PwJsh97FjC
+6IHVa7dQAi7OEcU+fMAm+Pnep9AEY2vtos7TBNU4R6kOBNEQOl5nD8jJJqeCGKaeOyxcQm1k
+8bx+/o17aWg9bqO2VQfdwmi1FszrW8gaJCBM3iOaVNcudHtpSMlX0UvQcWHOmYGHElhlEDVO
+z5WiRww3G3+i5dDyvwOPeXMBXUfCvZej1nn6cU7X4xb8yN0zvvt2lgzz+TbXQevqffH9iz5d
+53gFXwqUNsip60IY9bCQiWF1RNz0adEHTmTnAX9XrYcmeN+Dv6Rl0CUVdideCf2X9AMRjUtO
+POTWJQAAAABJRU5ErkJggg==</item>
+		<item item-id="8">iVBORw0KGgoAAAANSUhEUgAAAG0AAAARCAYAAADXGCLsAAAAAXNSR0IArs4c6QAAAARnQU1B
+AACxjwv8YQUAAAAJcEhZcwAADsMAAA7DAcdvqGQAAAFnSURBVFhH7ZjtrcMgDEWZi4E8D9N4
+GYZxBaTEMTR8teHxxJHyA4ca42sTVEWb5VDSsPn7bNEWZIu2IEI0JFCKlHsAr6++jDU6XcMa
+0n59TcZeX6VYMvqIVc5v8pOnKb6H7Uw0l4Rjsp/Uv+ESPiFJYbiC4esD3ZWNNRDjQ1CktKEw
+bPOToy2+5+2naD8WSpJUMgIbhy6Shf4RvskRP4zq+CbYg2ix/WqPxnCMFqfdIJMix657dG0F
+ufiPThvyw5B+5Pjtd4Z9sNP4d0U8BUVlMG7Mk9uUbIQ4d8gPoza+GfZB0fqpTUoZJIjfsxE/
+V2rjm2EfFO17nZY7uwsuPAjiotHpR1Id3wT7oGj9JEmRtyTWPZ9wPs79GAL/43Y/Oerje95+
+iBYuFu8uKVfm4EXEVU+uI+OFSBZPWE+zuf6YuHQ3+03BT3Bzs4fW+B62L/WPCJq+rvlvLCOa
+RUO4FfMsI9rmZIu2IC/EVjV9oB6R2wAAAABJRU5ErkJggg==</item>
+		<item item-id="9">iVBORw0KGgoAAAANSUhEUgAAAEgAAAARCAYAAAB+bOp4AAAAAXNSR0IArs4c6QAAAARnQU1B
+AACxjwv8YQUAAAAJcEhZcwAADsMAAA7DAcdvqGQAAAGqSURBVFhH7ZfLjYQwEEQdFwFZBEEI
+HMiCOwffyIEr4jQZkIFXZWhv+9MwwLDa1fIka/i53V0uG0bZh01UfOEh5BFoh0egHU4KZKxW
+2prgXFmFpumqsbpo7OSfuYPJNsU6ripsc3mwtI4TAiEITwZJrudTYwt+z51zIT/L1Gg/ltHK
+qksTkq/jLYHmefbHSMSbBMSixBjNXHUjVydDqCMQqK7rQAxisbBagvBZckHJ4nx5cdjMZFls
+ne16BJYbavA5Zdrr9Ur7CnUEArVty089CIiOU1OkIgjKcxLXZeH7SdT2OzunFmsSmOhhGJxQ
+OAaIs4lQR+Igoqoq2/d9cA8CURIeITAn2++jhC8EcghEkgWKnCvUIQpEs0BAsGyhQmBOtl/C
+eQcZnd97uq4LBBrHMX7kG6GOQCAEwTKDcyg5iIRfclCSrBCY894SOwdy4i7QLBHkDZFAWZau
+iQh1BAJBYRIGgekYgd3mHW/S/LtB3Gjv26Tdqz1wWzgOrtFyo9ryyHVIPUQOu+GnXvM3cVig
+9ENxg6vfJr+AEwIBLJu9wuO/I3+TkwL9H74Ac4WXXD+pLqIAAAAASUVORK5CYII=</item>
+		<item item-id="10">iVBORw0KGgoAAAANSUhEUgAAAE4AAAARCAYAAABzcpo/AAAAAXNSR0IArs4c6QAAAARnQU1B
+AACxjwv8YQUAAAAJcEhZcwAADsMAAA7DAcdvqGQAAAGOSURBVFhH7ZfNzYQgEIapi4KIRViC
+B7vw7oGbPXg1nuzADubLoOAwqCywm/glPslmxZ9h5uUFUcBLFoKfePmMV7hMXuEyyRBOgxIK
+tNcWIPCn7FkNSrYwu3t+wdav6zKbvHoShcOgEloXYYZW7u25BUmvmTZN6Ink15MknFZshHlw
+jlZk1J7Buq7uuKSeQzj7kMb/zapBUGpXc/9uac/WFDKCpxRMt0iRTdN4IllsvqX17MKReb0H
+m1sJgljTtHmwSPJIMKqnYEIk6WgBNt/rvruu46cMy7KYuKX1hI5zD/luwI4kjxg8E3L63Dfw
++g6di46z1HUNwzB4107zSqgnItzRLu3onlTHxfumwuHxOI6ujUKe5hWJiVwIR0YNF0KyBpRa
+++tE+kbRcbqi0+wgoHj4bx1XUk8g3DHabCuB1729DFkXLxf4X70ciEMv9ovTNLnc+r53x1VV
+bS+NwnpupmpIsnseuB2hlNSTJBxf924x8f7bBvgGVk+4HYkWi3aN3cM/Y55MXj1JXw4vB3/5
+suKQBmgS5QAAAABJRU5ErkJggg==</item>
+		<item item-id="11">iVBORw0KGgoAAAANSUhEUgAAAJoAAAAlCAYAAAC6Y/C3AAAAAXNSR0IArs4c6QAAAARnQU1B
+AACxjwv8YQUAAAAJcEhZcwAADsMAAA7DAcdvqGQAAASESURBVHhe7ZoJkqwgDIY9lwfiPJzG
+y3gYXrGaFfC59PRMvqqumbaJRvhNArgEw3iBhR4wjCcwoRmvYEIzXsGExtiCW1zYwJHdr2Fx
+8MhbUF/i9yUs8dP82YJbfdhbG4k9+LXYwQ+6J9hmDb5/wtwn8DybC27TfTGhIeJA4k5uHfq6
+0KgvUQjl++7DCn9L3/HDwclCOvTp0n3V77t37XybW8KiCCaSfofXg+dSfDGhAWIHSnqaj2h7
+8E4foDMwX6i4KHGwuz4SoZXvq3RCRSwJzY8U0Y7/qS8mtErsQOUpvl1odbC2+DenHyYq6Etq
+r6W81uiIeCJYaDlSK+3p9dFP0U4RYYP7YkIr9MTU+w0zIzRQZ5XBpIMnXk+LJAAWBRGkTtMb
+pogkRrqJtFqhvvwhoSkFcen0OLha54oD3+icVxsQJposPhhtmC/MhoPt8DlRRIupTfONTS64
+b7rtAb2HPyS0PrRjIH2hQWYimiQaXPiLvjAbjmjXwKkzRhyp7eYGaTEV/oIfuw8OHKS+mNAK
+PTH1fsOcERqZAYIoIV5vQmg0XWHoZIBGvHzd9p0IB8JmnSwKcl9MaBWtAC5T92FdkzgntCPN
+kijCfAF1HZ04NHgBfoDTe4s07d7WsLL0r50rk8Wm+C/4UoTGHUlPFTsRaIc64jiOO+GuBcd3
+oE/hY1yOTgLCksLHEHwBEa2IBTTIYhPUip7aIh52k3cvOL4B9fkh6P2LnPDlx/Sf7gtOnSmU
+8giENIRydxanXFRyu27nCk/BZ4j3xDvqPmAaHF1nxheaNT6J7gup0aiwSpRDhao/TlTU62q+
+roa0xqA1iSgontcx1Dfjm2CTAbROErcVPIxEe/D+GOk8O3Jhi4fATOqZWVMF15PoMzY2PgQT
+GhTE5qPgQHqE+1lFaDBt1rUZejwxITTR7iaYKO3z2if1Px2Qo+7ywddBL7VbjG5QBjRyvSM0
+i2jfiCC0KiwoilwfMREg8RyzJCpA3lZmLnUa34gstCgaMuLwfSUEWNBsJnQygGZamphsMvCb
+UYR2ndPR6ccsbxhP8JjQvnbB0XiEB4UW+bYFxxH/4yu1AWVEi+Az23DKJEjIAmKNLIC2GWP7
+wXv/V3hYaL+JExG6QW2ubsNlsR36xO/9pxZVPAOhsTcw4LmmfDmHCW2S0zWnZEPFRRnWqURo
+yhbgMKJpfgze+7+CCW0GNosGg/UD3/sfCS3bjSLWyJdzmNAm4AMH6qwiJjp43KYTSQAsCiJI
+naY0FK8NSGmTPjgCfV/OYUKbQNyxYKLB63xzNhxsR9cOQUQjb+VCuNC4b5otRLyH/8SENoHY
+4Uw0uPCfs+GIdg2cOuuWH4ULjcB2fgqD9/6vYEKbQBy4UnO1wyTC6DbCAAP66YpOBmjEK62k
+axPYrFNYYun7cg4T2gy0sK/H0JoWKa6ZzdVtOFyftUgD3vtPh8CW4JzYFP+7vpzHhDYJe7ov
+RyeBm5cULnGzLya0acji64TQmE2PdD4aVT7EA76Y0E5Rt9RgGhwNSLXpQbepPskzvpjQjFf4
+B88cZurb4bvjAAAAAElFTkSuQmCC</item>
+		<item item-id="12">iVBORw0KGgoAAAANSUhEUgAAAKIAAAARCAYAAABerHfAAAAAAXNSR0IArs4c6QAAAARnQU1B
+AACxjwv8YQUAAAAJcEhZcwAADsMAAA7DAcdvqGQAAANMSURBVGhD7VhrzoQgDORcHojzcBou
+w2H6hYdSpi2u6yPfJk6yP1Sk05lScB29ePEP4PDGi+fg3P+X/ymOz0R5oeIpk8/gKY7PRHmh
+4imTz+ApjmaU6B05H/E2Q6KwuEJ0HBbJO0/9Vr6u4/p8kfwSKG1j7kDn59xCgQdLgRbtPkcZ
+M3l+CKhJRTeZc3W0hEQpLNu1295l4wb97vPiaCEW3lg3Qm8Z04gSKSxZCCleRUsIA5b73Lws
+ULtGY8u1Nf95pOC3WGVRbYkzjiaH1bArChE16RhNbsXENK3FiPwSBc9NvNeLI4W4LZ6Bi6E3
+xFSjpBAotgRFfk2wvGoR2fBhPCaMiF4R8AbwpIeYNReVwh73DyE0YRAmZ25KB0NNfa+g270Q
+HHcgOuJMb/ZMiZIohPqwTIptu5nqc5fh1Z/v87FbO8atgIOtUhWKEd+AcUOhsmGakdI4tq2h
+oaWAWK5texWaAKTJmG/rkmyO2iS2i9u9kBznQH3xetS7x5RRUqBWh4oZ68SeYh7TEsxxMGAb
+LN5HiJWrYjxDDb/9l0uhrMlnnrzwPivEcSWXrX7rXOMWyHVQNWHQTB4Wf/TkA/DYzHnGC43j
+DBh7T+81poiy7fO4utlznGg9XAtDP0hefe9SjAdjjNeFgW7EuWMeokjtQpzlpprM5o4h82bb
+by5MVig4/x1eqBwnOFqI63M8pFAAImViMFJrtRiw4MvkJb7viDF3jPEGe+fDM2LZeq1CXK9X
+Tj3eXm66yWvhhe5FOzvm7shne8ILnaMN5LSnt1qI/EuzY9Ip2LYkCIixOrTt4CpkTpx3PeTD
+V5x1hhN5sqLP4vKvcGMOVRMG02Qs/BYfi0RyvN4Lk6MBGXuuN2zNvOPwDgKdiJ1d1ntDgQ5B
++OFeJlihH5A78PD+Oeo5jv+0DmbFVvQwup7QiOcrNBmRx+mI5CFpvUnc74XOsS0MnIh/tPFn
+pt6zj5UT0FbUFMZfBr+FRDEqnarlNdNEN/kazOKqMLyYcaxn2BOY/31zBuMX5BRlleh/ov4S
+tHPVcCSYaDIz+TzsuAITLyyOKQbC9XcIEFOPcgq53epJdWSR9sb8CuTWjIVpaWKZfB30uCPm
+XtzDUca8I8qLF4fxB1zLkoSzSXo2AAAAAElFTkSuQmCC</item>
+		<item item-id="13">iVBORw0KGgoAAAANSUhEUgAAAI0AAAAlCAYAAAB/EWomAAAAAXNSR0IArs4c6QAAAARnQU1B
+AACxjwv8YQUAAAAJcEhZcwAADsMAAA7DAcdvqGQAAAOVSURBVHhe7ZrBkesgDIZdlwtiUkRK
+2ANd5J4Dt/SQa8an7SAd8EYYsCREbPYFb96zvhlPvIpNkPgtBN7BK0ojAzcoyhoqGqUZFY3S
+jIrmYEx29INxpW0YwjHaCX/hx2AfPTaraA5EFgcRjfMmiSKIJAmE241Pd6loDkaRaYggkFCc
+QddN3o6DT3+qaA5GIZooiGBzJk9P/DpnlqlLRXMwuBhmIMPQaQuuw/WNiubASKKZrPF2ihln
+tH4uY1Q0SqQQDdQ0USikdtGaRkmIoiGFcBIHWz1lYb0QzfP55CblXweyR9yP4fXLW/ZpoIE6
+cf7LqkyAOpf1fC6wSCedN0i1n0/yafE5BRcHe8h+o+uIn++OmWTbh6oy6qIpK+3FjhUJQZI2
+jXhK/GQkn6SnlPsyeWvwgHaKmWTbgZoygmjKKWoOGklhEaiuSUy40xxSaH0mhU+zkYkE1wGR
+yXqzjHbfmEm2zhDRfH9/B7Gcz+fweb1ew+ftdpsviMo2hqVPVigtcyFPsxj0VIkIg9EADEjx
++2lQ7Dy3BzOe59HUU/iU4f2iS9VgsXYRVfeYSba+ENEkoaRzALINnD8ej1h5G+/An+gk+FZU
+5MDaUyM9aSK0liBH7WY8IDmFV2oF1Efsh+hTJHyX2nfGG4t9nby1y317xEyy9SSL5n6/Z6GE
+L9j519dXdcOH2wMbAiDe905yFonTSdEn+pRy0VT7htpxFsSDpiAQERpA3k6PmFEbz4Tz+L3r
+CO2lhiGTJGP6IXyeRIOfjh4BKPlBpiGFJ1qdSH0i08JSq7zuWxKJ9TZdE2sdyDq0+f4xk2w9
+Kaany+WSzwE8PVGnltTOAxPYEIBeaZX255Vo6stW0SdMEAlri+9zADvETLL1hIgGBHI6nXIh
+DAKCz1wIA6hwzB0FZ0nwUf1QLWbXCrgyzW6GZI94jMabnLGEPRXe38InjvOGdW5+h0NMM11j
+Jtn68nLJ3UKz2n9hqVgyeeeEzBD71exTI83tSzGTbJ2pKqNVNHwl8pKQCfbflOJItQDYljFo
+8OlHNLQvxUyy7UBVGam2aQNS5ZoTqMb4dcrpiYtom09/w5b2pZhJtn2oikZRaqholGZUNAcl
+baXUDnilVENFc1BgsxbeAoB44BzYuvjZdpXy35EyCQhHRaM0AS+osWjCzv8KKpqDA0JJ/9kA
+bwPgWENFc3Bw0ctfWtdYv0JRGCoapRkVjdKMikZp5g+u5vm9udbp0gAAAABJRU5ErkJg
+gg==</item>
+		<item item-id="14" content-encoding="gzip">H4sIAAAAAAAA/4xSy27TUBCda1/bedYhISSpA3kRQniJXFCBXRVViEVbpLBgWZnEbYMICalB
+ldhEfAB/gNiwZYdYwxYhfoYPCPNoG8SKa41n7syZmTOjmwEAhfIEJcW2jf9E9GoQHYynLx2g
+cxclOZoOxafZ94Bgk+HjZ8+jYcweGHC+hX/36HDWnx6LexvFQ8fgDLhDuSjfsPNnlN/W6k4n
+j5Jj27KZnY7nURRwzKBkZ2xqU/kOsLAd8xH1pnZFO55oNyHaSxr3B0A/kTKWDxAnkZ9yenAL
+7sNtmiNtnJ9YJ5mReBrAVlYPY5Blzxf0WErdofHW2PMV2TpKG7iHVYiRz60WXs4AhvsocI7N
+d75MZD68xbgLBZP/hUb+PNcZFbCX9RQ2AIrmPU61KMAFjnwqUs99TuZNlKSDU5ahShXR5XWG
+v6kwRaQcCMGzO1QlsXxRqFXRdUmoVbl6TS4lvtQFrBtSvd4U3WjJCpuXZUUtrt4DaMvqWlfE
+316triOrazNyg6a4KsyaKwx0pV3jmnDrouu60OkynRuyi/rpLm7y6/JHZu9gHs4O9/an80kY
+e4wt0iNl91YYh/KQ1kWBhRX4YdMqO7QUtumWCo/HRw+5jjxsCu2o07XzWeIHqrr9316wc7qj
+21paePE8HEZmy2ZAcAKvqRyoQC3JUirAwZY1ZanAxgI1ZatAL8mjEQNLNBzELDYx5BKGsjzG
+oJEgDIGTVIfSU4jh9DRiOD2DGE7Pci801hiDhk8YAgtdf/f1JJqPh+ELWUuCaT9CGcEYP2pO
+rzp1stN/Tubvyx8AAAD//wMAxQcmQV8EAAA=</item>
+		<item item-id="15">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</item>
+		<item item-id="16" content-encoding="gzip">H4sIAAAAAAAA/4xTzW7TQBCetdc/+WkckpbQOn/QhHKqyAoiuJWqQhwKSOEBKpO4bRAhwTWo
+x4gH4BW48AiIM1wR4pXCtzOlReLCWuOZnf1m5pv1uExECvICUmTbxTtM347Sk+n8jUd23YMU
+JvOx+DT7HlrYbPz85at0nLOHRhzv4O2fnS725+fiPoQEcIwugU8h35TINuq57tXerjqkyrbj
+MjudZ2ka85mBrC3Y1GbzO9HS9cwn6D3ti/YC0X4oOigYJyJ6H4KG8od0n3ZpgJ4eoGM++Son
+Bp5dGqKzAZKXOHgZlA0Bsl+yZdn8UOLiFVP7hXM/4hSTCrpwHiGaquYj6C0rdI1PPlfRhTrm
+mJrk9OpCrLYuur4hBNctUt0lui60LvfUkMD6DSHTgGtTyDQ48ZZsaryJBaybkj1uiW62jf8D
+wa0OZ8/bnB2tdo33E/j2TfF30YlyBoS6t9jzpcvIof2628KsdYWhnpRr9oVbD67bQqfHdHbk
+GuI/13CHJySamKOTLFmcHh3Ps1mSB4zdsIPG7oMkT2QYtkSRAxo8nHYg+pA223ZXTM6nZ485
+jwxn0w6ZusDKWuEh1Tz8by/pWFf1ju5rKRLkWTJOzYErl3wR0FFVUrFaWUupGK2tOspRsYsU
+HeWqWK+sRwNDKxgeMMs9HPkWY6MCxsAILcaCCzaPDS8Cw+ElYDi8DAyHr3EtGBXGwIgsxoKF
+bvTs3SzNpuPktVxMyLSfQCY0xWOLRyQ/vUv/rPLfm98AAAD//wMA3PahHyUEAAA=</item>
+		<item item-id="17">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
+rkJggg==</item>
+		<item item-id="18" content-encoding="gzip">H4sIAAAAAAAA/4xTzW7TQBCetdd2/hqHpCW0TpMAacsJNRYK7a2qKsShgJQ+QGUStw0iJKQG
+9RjxALwCFw48AOLOFSFuPE/4ZgZSJC6sNd7Zb76Z+byZlIjIwE5gBfFdvHPp6356Ppq88ojX
+A1h+OBkoZgXbZ9p48Oz5i3SQCUJ9yXfw9i8vpoeTK4WPYQGA/pL4BLYHq6DXJ3Q/sddnXhH7
+rIocV9TZbJamkcRi2MpUXBuvfyWau178AfuB9XX3At39nO5BPnZCorc5CDZBlx5C+31Yj2sV
+JPYFscD4+7SLyJ5GqCjp86AUEyiHRW4s7ruitC/H1R+I+6GUGJaJXOen24P0+D0Ezst0QyIf
+K/gOcyY5Va3p1VRadVX32ppKXGWm2SW6qbKWZ6prYu2WiqkDWlcxdSm8oYeq3p+SbUOrR5u6
+N5qx/w3Jmy2pnjWlepeoHXvfwW/eVryNLzFOF5dBdwT53BZmj3/fu6ps85pDHW3X2FJtHUDb
+Kqcjcnb0GqI/13BPZiQcxqfns2R6cXo2mY2TLBDuGo+awEdJlug4bOhGDmTIePJIbMOa4vOp
+kFyNLh9JHR3PBo+Z+c3VtcBDpnH83yjZyHbsjt2y2iTIZskgjY/c5ZAy2jIVMpFZsGdMhE9b
+tIxjIhclWsY1kV0wYsGhBRwPnPkBQj5zOCsQDpwcc5ic5zqcXgBH0ovgSHoJHElfkV5wysKB
+EzKHySo3fPpmnM5Gg+SlXkxOZD+GDWmEh5uHpH97l/5Zpb8PvwAAAP//AwDI9HAkJwQA
+AA==</item>
+		<item item-id="19">iVBORw0KGgoAAAANSUhEUgAAAXAAAAFDCAYAAAAj91U8AAAAAXNSR0IArs4c6QAAAARnQU1B
+AACxjwv8YQUAAAAJcEhZcwAADsMAAA7DAcdvqGQAABZCSURBVHhe7d3BkbPImoVh+TQ7rBgr
+sKIjxoMJ1u1Ae8B+Vm3DDa3ag/aAiZSECpIEIRU6h8x8nwjFLSHxf+SXdU/RCMFlAABk6RIv
+AADkgQAHgEwR4ACQKQIcADJFgANApghwAMgUAQ4AmSLAASBTBDgAZIoAB4BMEeDIyHXomstw
+uWw/mu4arzhcu2bxvrZfvCv574f3pdYPdfp2+f5L0w3jFixeXxYFPkaAIzvXvp2FZHAPynbY
+jsd+aENAN932+67d0N7Cdl7jGfBNVOf6+HdXAvoe/s3Q9cs/LMBvEODIUAjMRIBHy4LrLVyb
+oYn3km+PZmhCGMcrhX9/ZU9+rc64Tvh3Zxl+7YYmhPdyBeDXCHBkaF+Aj4c9mrYfrrcXHnvQ
+Y8JewyGQx3tmCftJgI9hPf0vgfsfj8Q/AxyCAEeGdgT4GKbz3eF5gD/cD79Mg/bDAJ8ea2+7
+oWuaxHF24DgEODK0I8DDcfJFCKcDfHzvz+LPAzwYP7gMe/7ANxHgyE/Yu07tRX8Y4ONe88/i
+yYeV4+qTwy2vAnysPd+rB45HgCM/ewJ8/FBxtiwV4OOpgxtnloQ/BLcwf5w2uBXgYdvC6+Mh
+nK33Ar9EgCM/fbs4vJEM1nEvPJwOeHth+SFm99ir3nu0I1nnKYT+zx+C54eo7IbjSwhwZCcE
+Yxy4q8F67W8hvXoaYdslTiNct1pnuB9imW/XuHcfLweOQYAjA/cgvO/Jzvdyn6/fPjiMl8d+
+vsizDOA90l/kuZ9rvrKn/Ty1MIR44nXgFwhwZOHnA8ToizfPgJwcr04Eaeqr8O/sFafWb7p+
+8dX7We3nh5mTx8d/PIAlAhwAMkWAA0CmCHAAyBQBDgCZIsABIFMEOABkigAHgEwR4ACQKQIc
+ADJFgANApk4Z4OGCQYuvQ0++ljy/GujPtSbiVQCgZKcL8PQlOMO1nceADj+PFxMKFxeaLOc6
+EwAqcroAD0KIzwJ8vEj+/cnQjVeDC3vlk93xsOf+zgWKACBneQT49HKik7uxxO+bPl9cBY4H
+Dx5ZPoZMHrdtFdNX3CEO5sfCxS2q4vfFAV46xliGLMeYCLCvPjLgmEd9xR3iYL7pu6ELF84P
+Ib5zD7x0jLEM9jHGYbn38Qb7GAUcY9RX3CEO5uUx8McHlxvHwB3NVGOMZfj6GOPgTT2+7Otj
+PAHHGPUVd0gGePLMk8nPs5D3NFONMZbhsDHGoSwM6FcOG+OJOcaor/jC9NZV8eGR1PK188Ad
+zVRjjGX4aIxxQJ8kqNd8NMbMOMaoryjiaCbwFXFInzysa+XIHH1FEUczgcMQ1tlxZI6+ooij
+mcCvENpZc2SOvqKIo5nA2wjtYjgyR19RxNFMYDdCuziOzNFXFHE0E9jE3nbRHJmjryjiaCaQ
+RGhXwZE5+ooijmYCMwR3VRyZo68o4mgm8ERwV8eROfqKIo5mAgR3vRyZo68o4mgmKsbhkuo5
+MkdfUcTRTFSK4IYpc/QVRRzNRGXY68aEI3P0FUUczURFCG5EHJmjryjiaCYqQXgjwZE5+ooi
+jmaiAoQ3VjgyR19RxNFMFI7wxgZH5ugrijiaiUIR3NjBkTn6iiKOZqJAhDd2cmSOvqKIo5ko
+DOGNNzgyR19RxNFMFITwxpscmaOvKOJoJgpBeOMDjszRVxRxNBOF4HcHH3Bkjr6iiKOZKAC/
+N/iQI3P0FUUczUTmOHSCX3Bkjr6iiKOZyBjhjV9yZI6+ooijmcgU4Y0DODJHX1HE0UxkiPDG
+QRyZo68o4mgmMsTvCQ7iyBx9RRFHM5EZ9r5xIEfm6CuKOJqJjBDeOJgjc/QVRRzNRCYIb3yB
+I3P0FUUczUQm+N3AFzgyR19RxNFMZIC9b3yJI3P0FUUczUQG+L3AlzgyR19RxNFMnBy/E/gi
+R+boK4o4mokT49AJvsyROfqKIo5m4sT4fcCXOTJHX1HE0UycFHvfEHBkjr7iDn17GZruGi8e
+huE6dM3l1qi2Hxd1Q3MJy5phuoqjmTghwhsijszRV3zh2jW3RiwDvB/aENTP5A5CoI/B3Q9t
+0w3jWo5m4oT4PYCII3P0FXcIIR4HeHKvvG9ngR7eMz51NBMnw943hByZo6+4wyLAb4dJ2qFt
+74dPxtCO3zd9fntf4oGKMN/4gjhTnPmir7hDKpgvbTv0t9y+H0oJGZ563zTAUTH2viHmyBx9
+xR22gjkYD6fEywlwPDH/EHNkjr7iDnEwx8e6n69zDBwpzD0MHJmjr7jDIsBvh03Gs02mZ55M
+fg7HyTkLBQFzDwNH5ugrvjCeRhgei73wx/L5mYScB44J5h0mjszRVxRxNBNmfHAJI0fm6CuK
+OJoJM+YcRo7M0VcUcTQTZsw5jByZo68o4mgmjJhvmDkyR19RxNFMGDHfMHNkjr6iiKOZMGGu
+cQKOzNFXFHE0EybMNU7AkTn6iiKOZsIgzDNzjRNwZI6+ooijmTBgnnESjszRVxRxNBNi7H3j
+RByZo68o4mgmxJhjnIgjc/QVRRzNhBB73zgZR+boK4o4mgkh5hcn48gcfUURRzMhxPziZByZ
+o68o4mgmRJhbnJAjc/QVRRzNhAhzixNyZI6+ooijmRDgw0uclCNz9BVFHM2EAPOKk3Jkjr6i
+iKOZ+DL2vnFijszRVxRxNBNfxpzixByZo68o4mgmvow5xYk5MkdfUcTRTHwR84mTc2SOvqKI
+o5n4IuYTJ+fIHH1FEUcz8SXMJTLgyBx9RRFHM/ElzCUy4MgcfUURRzPxBWEemUtkwJE5+ooi
+jmbiC5hHZMKROfqKIo5m4guYR2TCkTn6iiKOZuJgzCEy4sgcfUURRzNxMOYQGXFkjr6iiKOZ
+OBhziIw4MkdfUcTRTByI+UNmHJmjryjiaCYOxPwhM47M0VcUcTQTBwlzx/whM47M0VcUcTQT
+B2HukCFH5ugrijiaiYMwd8iQI3P0FUUczcRBmDtkyJE5+ooijmbiAMwbMuXIHH1FEUczcQDm
+DZlyZI6+4g59exma7hovvrl2zfy1azc0l8twuTTDdLGjmfgl5gwZc2SOvuILIaBDI9IB3g/t
+7LXr0DVjcPdD23TD+Iqjmfgl5gwZc2SOvuIOi73sh75th276Wt8Ol7afvH4ZxqeOZuIXwnwx
+Z8iYI3P0FXdIBvi1G7p+/lr8vunz0MzUAyfF3CATcaY480VfcYc4mG+HStr74ZF3AhwZYb6Q
+OUfm6CvuEAfz0HfPDygJ8EIxX8icI3P0FXeYB3P4oHL5nyq31zkGXgbmCgVwZI6+4g7xnvXU
+MtwfZ6GE0wk5CyVPzBUK4MgcfcUXQkDP9rITr8+Wcx54/pgrFMCROfqKIo5m4gPMEwrhyBx9
+RRFHM/EB5gmFcGSOvqKIo5l4E3OEgjgyR19RxNFMvIk5QkEcmaOvKOJoJt7A/KAwjszRVxRx
+NBNvYH5QGEfm6CuKOJqJNzA/KIwjc/QVRRzNxBuYHxTGkTn6iiKOZmIn5gYFcmSOvqKIo5nY
+iblBgRyZo68o4mgmdmJuUCBH5ugrijiaiR2YFxTKkTn6iiKOZmIH5gWFcmSOvqKIo5l4gTlB
+wRyZs7vif/7zn3jRw88NFyb3Vrhf5nW24H7DhfC+8dKvfTu/BOyRHM3EC8wJCubInN0V//jj
+j3hRiOShDYEcBXV8c4Wbvk1c3zus/50QdzQTLzAnKJgjc3ZXTAV42KNehnLYI2+HKNKXN2J4
+6oc2DvsDOJqJDcwHCufInJcV//nnn1t4h437888/h7///vv+wu1OOO3QjodFxr3w6D6V97f+
+3GXnkgjr6b0sj+JoJjYwHyicI3M2K4bj3mGj/v333+ce+BjEt1Bu26G/Be/9UEoI4bU97bXl
+wdZrn3I0ExuYDxTOkTmbFcMG/fXXX7efp4dQwvL/+5//moXueDhlLYzXlgdbr33K0UysYC5Q
+AUfmbFYMGzQeMokD/O///e/ZoZIxhNfCeG15sPXapxzNxArmAhVwZM5mxfHY9/hzEAL9vmx6
+Bkn44PLxc+IY+O0dGyHNMfCCMQ+ohCNzXlYcQzw8woeY4X+f54SHsH689hPAibNQJu9bhjhn
+oRSNeUAlHJmzu2LqNMJVjzNUXu9UT/bcD+ZoJhKYB1TCkTm7K74V4EHim5gxvolZOOYAFXFk
+zu6K61+lPydHMxFhDlARR+boK4o4mokJ+o/KODJHX1HE0UxM0H9UxpE5+ooijmZigv6jMo7M
+0VcUcTQTD/QeFXJkzrJi2IhvPwQczcQDvUeFHJmjryjiaCYe6D0q5MgcfUURRzNBeKNejszR
+VxRxNBMEOOrlyBx9RRFHM0GAo16OzNFXFHE0s3r0HBVzZI6+ooijmdWj56iYI3P0FUUczawe
+PUfFHJmjryjiaGbV6Dcq58gcfcUdxvtr/gjXDX/c1T6+zvjt2uNh+fzStI5mVoteA5bM0Vd8
+4Xa3++jOPdeufYZzCPfL8w4+0xtCzO/s42hmteg1YMkcfcUdtu6fObvbT3T/zem9NR3NrBa9
+BiyZo6+4w2aA326mfA/w+H3T5/fDLcsHDkZPUZk4U5z5oq+4QxzMM9duaB+vxe+LAxwC9Bm4
+cWSOvuIOcTBP9d3Pce74fQS4GD0GnhyZo6+4QxzM0+Wz+yRzDNyLHgNPjszRV9whFeDzZf3Q
+3X6enIUSPtzkLBQtegw8OTJHX/GF8TTC8BgD+3bq4OzDgsk535wH7kF/gRlH5ugrijiaWQ16
+Cyw4MkdfUcTRzGrQW2DBkTn6iiKOZlaD3gILjszRVxRxNLMa9BZYcGSOvqKIo5lVoK9AkiNz
+9BVFHM0sHj0FVjkyR19RxNHM4tFTYJUjc/QVRRzNLBr9BDY5MkdfUcTRzKLRT2CTI3P0FUUc
+zSwWvQRecmSOvqKIo5lFoo/ALo7M0VcUcTSzSPQR2MWROfqKIo5mFok+Ars4MkdfUcTRzCLR
+R2AXR+boK4o4mlkcegjs5sgcfUURRzOLQw+B3RyZo68o4mhmUegf8BZH5ugrijiaWRT6B7zF
+kTn6iiKOZhaD3gFvc2SOvqKIo5lFoG/ARxyZo68o4mhmEegb8BFH5ugrijiamT16BnzMkTn6
+iiKOZmaPngEfc2SOvqKIo5lZo1/ArzgyR19RxNHMbNEr4NccmaOvKOJoZpboE3AIR+boK4o4
+mpkl+gQcwpE5+ooijmZmhx4Bh3Fkjr6iiKOZ2aFHwGEcmaOvKOJoZlboD3AoR+boK4o4mpkV
++gMcypE5+ooijmZmg94Ah3Nkjr6iiKOZWaAvwFc4MkdfUcTRzNOjJ8DXODJHX1HE0cxTC/2g
+J8DXODJHX1HE0czTohfA1zkyR19RxNHMU6IPgIQjc/QVRRzNPB16AMg4MkdfUcTRzFOpffyA
+mCNz9BV36NvL0HTX+cJrNzSXy3C5NMPspZXljmaeRs1jB0wcmaOv+MK1a26NmAf4deiaMaD7
+oW264f7q2nJPM0+h1nEDZo7M0VfcIYT4LMD7dri0/eTpZbg9XVtuauYp1DpuwMyROfqKO8QB
+vvZ8bXkQmpl6FCuMreTxAScRZ4ozX/QVd9gK5unzteWBo5k2NY0VOClH5ugr7rAVzNPna8sD
+RzMtahkncHKOzNFX3CEO5tVj3WvLTc2Uq2GMQCYcmaOvuMMiwKdnm4TTBlNnocyWe5opw/Fu
+4HQcmaOv+EII7/EDgVmIr5zvvbbc0UyJUscFZM6ROfqKIo5mfl2JYwIK4cgcfUURRzO/qrTx
+AIVxZI6+ooijmV9T0liAQjkyR19RxNHMw/FhJZANR+boK4o4mnkYghvIjiNz9BVFHM38NYIb
+yJYjc/QVRRzN/BjBDWTPkTn6iiKOZr6N4AaK4cgcfUURRzN3I7iB4jgyR19RxNHMTWNon227
+ABzCkTn6iiKOZi4Q2kA1HJmjryjiaOYssB31Adg4MkdfUUTSTAIbwIMkcyL6iiKHNzMO66P/
+fQBZOzxzdtBXFPmomXFAE9YAdvooc35JX1Ek2cw4lOMHAHwomTlfpq+oEoezobkA6kGAH8jR
+TAD1cmSOvqKIo5kA6uXIHH1FEUczAdTLkTn6iiKOZgKolyNz9BVFHM0EUC9H5ugrijiaCaBe
+jszRVxRxNBNAvRyZo68o4mgmgHo5MkdfUcTRTAD1cmSOvqKIo5kA6uXIHH1FEUczAdTLkTn6
+iiKOZgKolyNz9BVFHM0EUC9H5ugrijiaCaBejszRVxRxNBNAvRyZo68o4mgmgHo5MkdfUcTR
+TAD1cmSOvqKIo5kA6uXIHH1FEUczAdTLkTn6iiKOZqoxxjIwxjI4xqivKOJophpjLANjLINj
+jPqKIo5mqjHGMjDGMjjGqK/4qb69NSg82n6y/NoNzW15M3TXn8WOZqoxxjIwxjI4xqiv+JF+
+aJ8BHX5uh3uGX4eumSxvumHMcEcz1RhjGRhjGRxj1Ff8RNjLfoZzCO1HgIe98snueN/+7J07
+mqnGGMvAGMvgGKO+4kdCaF+GJuxqhzB/pPS1a+7LxndNnodm8uDBg4fyoaav+KnxWPfkMMlW
+gANA6fIJ8L4bums4/n15HjaJAzt+DgAlyyPAF8fAHx9cbhwDB4DS5RPgyTNPJj/PQh4AypdH
+gD8Oj4wfFMwOk6ycBw4ApcsmwAEAcwQ4AGSKAAeATBHgKM/zc5Ho85ISTb7YVqRKPuMaP+N7
+9/eVAEd5rtfH2Ujz6+OUZ/69iBL1Xcnzd/eb768Q4CjXtRu6crNt6Nt26EveA3/ufY+nEBdo
+8l+Ln4yTAEeRnqedlhpufXv/0lrJAT6afQ+kLNO97/BFxHf3xAlwFGx66eGS3C/uNr2I0rv/
+x8/NtWuLPAYeAvz597dv357HIgM8+ZesgA9D3hrX2vKTSI7lheQ6m+O8Dl3rO4aa3N4Xkuts
+jdG8B57c3heS62yNcTxcFC8USW7vC8l1UmMMlwN5fE4zC/Odigvw9Ke56zd+yMV741pbfg7p
+sWxLr5MeZ/g/z33PNB0GCunt3ZZeJz3Gn5d9AZ7e3m3pddJjnH772jTEle3dll4nPcbbs/H3
+9YNBFhfgweJT3UIuerV7XGvLT2Qxlh0W65x8nIvt3WGxDmO0W2zvDot1vjTGKgL81fNcxNu9
+9nxt+ZnE2xSOcbb9/Be+jbZ5uc72c7d4exjj3XKd7edu8facaYwEeEbi7V57vrb8TFLb9Nz+
+8GFO2y8O+8TrvHrultoexrhc59Vzt9T2nGWMBHhG4u1ee762/EzWtul2PDA+zvsQr/Pqudva
+9jDG7THFz93WtucMY6wiwL91/Elt97jWlp/IYiyTZXv3as4+zsX2MsbZ60+M8WN1BHghN37Y
+P6615ecRj+WT44pnH2e8vYzxLl6HMX6uuAAPjUt+uSF1DmZG3h7X2vITWB3LhtV1TjrO1e3d
+sLoOY7RZ3d4Nq+t8YYzFBTgA1IIAB4BMEeAAkCkCHAAyRYADQKYIcADIFAEOAJkiwAEgUwQ4
+AGSKAAeATBHgAJApAhxIuF0q9ODrVgBHI8CB2Ad3BwccCHAgsrwUKHBOBDgwMb0U6NrdVoCz
+IMCBCHvgyAUBDkQIcOSCAAciBDhyQYADEQIcuSDAgalw9/DU/QyBEyLAASBTBDgAZIoAB4BM
+EeAAkKn/B+LeTvwWqAZ/AAAAAElFTkSuQmCC</item>
+		<item item-id="20" content-encoding="gzip">H4sIAAAAAAAA/4xUzW7TQBCetdd2mqRx2lKS1ClJk4YS/kRXKMCtVBVCogWpPEBlErcNIqSk
+BvUY8QC8AhceAXEGcUOIG88Tvp1JGyQurDW7szPfNz+rkfNEpCDPIVnWXeyZ5M1+ctQfvvbI
+rruQud6wKzbNtgcWNug+e/Ey6aZsoX3mO9j90+OT7eGZmHchAQz7F8A9yFdkLSJXG/JEz+52
+rUCKtipyXK5Op6MkidhnIPMnrGpT+UY0dj3zEeeW9uX0Ajn9jJzBnHFConcZFKyCTbqH2m9D
+OjZWln1f4AuUb+g+PB34NhE+x/RxkDcEyHbOJmb1fY7TF0z2O/x+aBZ/IU2hyKF6ENd5iCi0
+YD6g0HFIi+z5tIB+1KGlLjFlXLgklCVL+e2CsiyUJboslOULClFJ6vHK0lapImd5RdqrWKi6
+QxRJSxd3qgqxvCqNVGG6Io1UOXBNLiW+1AWs1yR6vSHnWtP4P0BurHP0tMnR8Uwt4/0EvnlV
+7C20opxNQt4NtnxuMbJjZ+OaVNaYYagt6dauS21tmG5IOW0u56a8Q/38HW7xfIU9c3A0ik+O
+Dw6Ho0GcBoxdtmPK5p04jWejxINkN3c67CiJVlm3t2x81j99xHFktO2r7KkpVtYEH6nq7n9b
+yYt0Ua/rDd3SkiZIR3E3MTsy49GUUlNFUpGaWE1BAb2mHBW5CFJTror0xFq0dU2geCpyxltw
++RZjWQFjoGTO6XPAMD0LDNNzwDA9DwzT5y3GsgqMgRJajAVLueHTt4Nk1O/Gr+RpMlz2Y0iP
++vhs8pDkp+HSPyv/9+UPAAAA//8DACZwvs5lBAAA</item>
+		<item item-id="21">iVBORw0KGgoAAAANSUhEUgAAAWkAAAE7CAYAAAAfPXCyAAAAAXNSR0IArs4c6QAAAARnQU1B
+AACxjwv8YQUAAAAJcEhZcwAADsMAAA7DAcdvqGQAABXrSURBVHhe7d3BserIloVhfOoZVrQV
+sqIi2oMOjcuB8kDzHpUNLxiVB+WBOlIgjpRKCcGBtVKb/4tQvCKBu5X73LtOvkTAqQcAVOuU
+DwAA6kFIA0DFCGkAqBghDQAVI6QBoGKENABUjJAGgIoR0gBQMUIaACpGSANAxQhpVOLSt+dT
+fzptH+f2kj9x0DWn/nRu+/K9c5f2vPhzm27xqOL5pMeVnp/OaziH/Jwn57S4f1kUWCCkUZVL
+1yzC9hpuTb8aaZe2Pw/Bd+5XMryg65sUwud2/c9NLm3fDIGa/wK4hfg5O6/L7c9dCeFrwJ/7
+ttt9ovhyhDQqk0KuENIbq+QUfOemGYJ6baWdXIYAPd8CPT/O/TkF7uLp3RDSpT93/byuz0l/
+7iynh18mz/wiAQhpVOfZkE6BmIJvXNmWHzduUZybrr8MD7g9fkzRS9quuD1mlqKvhPR0dT+u
+tK+/IAp/DLCJkEZlngzptD1yC9r7VkL+wDEw58vaeUjfXLdWpn/GiyE9+cWQtkra87mw7w08
+RkijMs+FdLrvHn63MF4EagryxXg5pMfH/gy/HtLJ+GJhWsEDryCkUZcUtKXVbSkM02Nn4ytb
+Hk+E9Lj6/RmevEA4Pn2yNbKolbvVLq7wgR0IadTliZAuXQpXDsTbC3mlQC9tgeRXkkyv2Ehh
+PwT27ZK7wnndjb9Exu2WrccCKwhp1KVrFlsL5TBMwVu4LO/Rlke6lG64a/nCYXtbHe/dmSif
+1ygF+8/53V+4zM8LeICQRlVSmOUhWQzDyQuGcyur4eGubgji1UvwmrZwCd664nkNrtsh89Mb
+zysfB7YR0jC7htd1hTlffd7vH158m4yn7YeNsPtZtXaFAB39vJll/TFbym9muV6LvbJinrzp
+pnnmtwG+GiENu58X4bI3k9xDbbIf3N7eAXi/PQ+7xT51IYQXj3liiyMpPT/9QsjfRj47t/sL
+iNvnBuQIaQCoGCENABUjpAGgYoQ0AFSMkAaAihHSAFAxQhoAKkZIA0DFCGkAqBghDQAVI6QB
+oGIVhvT4aWHpyD/X9+cDauaf374yDgAHV11IX9rmHrTzj4JM4T2G8PQrltbGAeD4qgvpmWGF
+fFtNZ58ffP9uu7XxNLn8U8c4ODg4fnmo6Ss+5efbN9LHQ04/+nG8vTae5M11NfkTosyjJPLc
+ksjzizK3PDOc+aGv+IxL2ze3wF0L47XxxNFQFeZ2XJHnF3luiWN++opP6Nqf/eW1MF4bTxwN
+VWFuxxV5fpHnljjmp6+4Uwrb2bdlrO09r42bGqrC3I4r8vwizy1xzE9fcYf56rjr2+G/J1dx
+pBcUS1d3zMY9DVVhbscVeX6R55Y45qev+MBw2d1so35y7fPa9dAr446GAojLkSn6ikKOhgKI
+y5Ep+opCjoYCiMuRKfqKQo6GAojLkSn6ikKOhgKIy5Ep+opCjoYCiMuRKfqKQo6GAojLkSn6
+ikKOhgKIy5Ep+opCjoYCiMuRKfqKQo6GAojLkSn6ikKOhgKIy5Ep+opCjoYCiMuRKfqKQo6G
+AojLkSn6ikKOhgKIy5Ep+opCjoYCiMuRKfqKQo6GAojLkSn6ikKOhgKIy5Ep+opCjoYCeCz9
+0zzmoc8UfUUhR0OBWi0Dx3sckSNT9BWFHA0FPi0Pu2cO/I4jU/QVhRwNBX4jD9W1Ax6OTNFX
+FHI0FNgjD10C+BgcmaKvKORoKJDLQ5gwPi5HpugrCjkaCuRhzF/DOByZoq8o5Ggovk8eyPy1
+i8uRKfqKQo6G4jsQyt/JkSn6ikKOhiIughmOTNFXFHI0FPEQzBg5MkVfUcjRUMTAqhkljkzR
+VxRyNBTHRjBjiyNT9BWFHA3FMRHO2MORKfqKQo6G4ngIZ+zlyBR9RSFHQ3EcrJ7xLEem6CsK
+ORqK+hHOeJUjU/QVhRwNRd0IZ/yGI1P0FYUcDUWdWD3jHRyZoq8o5Ggo6kM4410cmaKvKORo
+KOpCQOOdHJmiryjkaCjqQUDj3RyZoq8o5Ggo/AhnfIojU/QVhRwNhRcBjU9yZIq+opCjofAh
+oPFpjkzRVxRyNBQeBDQUHJmiryjkaCj0CGioODJFX1HI0VBoEdBQcmSKvqKQo6HQIaCh5sgU
+fUUhR0OhQUDDwZEp+opCjobi8whouDgyRV9RyNFQfBYBDSdHpugr7tQ1p/7cXvLRvjmdhkad
+Tk3fjcOXtj8PY+d++hRHQ/E5BDTcHJmir7jDpT0PzViEdNfOQvjq0rfnMZy7vjm3/fgQR0Px
+Ofw44ebIFH3FnVJQz0M6hfF1Fd3cl9DDkrs/TQbSCny86WgoPoMfJWrgyBR9xZ1KIX1JN29b
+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
+FYUcDQUQlyNT9BWFHA0FEJcjU/QVhRwNBRCXI1P0FYUcDQUQlyNT9BWFHA0FEJcjU/QVhRwN
+BRCXI1P0FYUcDQUQlyNT9BWFHA0FEJcjU/QVhRwNBRCXI1P0FZVSQw1NBRATIf1m94YS1gDe
+gJB+s0VDx7DOxwFgh0WmCOgrCm02lLAG8KTNTPkQfUWhXQ0lrAHstCtT3kxfUeiphrIVAuCB
+pzLlTfQVhV5uKGENoODlTPkFfUWhXzeU1TWAiV9nygv0FYXe2lDCGvh6b82UnfQVhT7SUMIa
++FofyZQH9BWFPtpQwhr4Oh/NlBX6ikKSho5hragFwEqSKRl9RSF5QwlrIDR5phDSH0JYAyE5
+MkVfUcjR0Bm2QoBQHJmiryjkaOgqwho4PEem6Cv+Stc3p9PQqNOp6btx+NL252Hs3LeXn0c7
+GvoQYQ0cliNT9BV/o2tnIXx16dvzGM5d35zbfnyIo6G7sRUCHI4jU/QVX5bC+LqKbu5L6JTL
+TX+aDHTNz/2Ohr6EwAYOwZEp+oovu/SXtES+bW2MQXxpz/15srye3r5uiyyPqhHWgF2eGc78
+0Fd8hxTUt22NRyF9WIQ1UB1HpugrvkXa+ri+cBg2pEdshQDVcGSKvuJbXPq2ub1AGGFPei/C
+GrByZIq+4jt0zWT1PLm6Y7INkjgaKhF1XkDlHJmir/iqtGIeN+9nl3cc7Drpd5lug7DCBiQc
+maKvKORoqBVhDXyUI1P0FYUcDa3Ct84b+DBHpugrCjkaWg22QoC3c2SKvqKQo6HVohfArzky
+RV9RyNHQqrGyBn7FkSn6ikKOhh4GYQ08zZEp+opCjoYeDqtrYDdHpugrCjkaemiENbDJkSn6
+ikKOhoYwXV3TQ+DOkSn6ikKOhoZEWAMDR6boKwo5GhoaK2x8OUem6CsKORr6VQhsfBlHpugr
+Cjka+pXyFTZ9R1COTNFXFHI0FIQ24nJkir6ikKOhKMgDm58LDsqRKfqKQo6GYqc8tAlvHIAj
+U/QVhRwNxS/kgb12ACaOTNFXFHI0FB+WB/a7DmAHR6boKwo5GoqDykObg6NwODJFX1HI0VAA
+cTkyRV9RyNFQAHE5MkVfUcjRUABxOTJFX1HI0VAAcTkyRV9RyNFQAHE5MkVfUcjRUABxOTJF
+X1HI0VAAcTkyRV9RyNFQAHE5MkVfUcjRUABxOTJFX1HI0VAAcTkyRV9RyNFQAHE5MkVfUcjR
+UABxOTJFX1HI0VAAcTkyRV9RyNFQAHE5MkVfUcjRUABxOTJFX1HI0VAAcTkyRV9RyNFQAHE5
+MkVfUcjRUABxOTJFX1HI0VAAcTkyRV9RyNFQAHE5MkVfUcjRUABxOTJFX1HI0VAAcTkyRV9R
+yNFQAHE5MkVfUcjRUABxOTJFX1HI0VAAcTkyRV9RyNFQAHE5MkVfUcjRUBXmdlyR5xd5bolj
+fvqKQo6GqjC344o8v8hzSxzz01cUcjRUhbkdV+T5RZ5b4pifvuInXNr+fDr1p9O5by8/w46G
+qjC344o8v8hzSxzz01d8u0vfnsdw7vrm3PZjTjsaqsLcjivy/CLPLXHMT1/x3bqmPzXd5Oap
+H286GqrC3I4r8vwizy1xzE9f8c0u7bk/T/Y4prdTQzk4ODjeeajpK77ZVkgDwNER0gBQscOH
+9NaeNAAc3fFDenp1R7oUb3J1BwAcXYCQXr9OGgCOLkZIA0BQhDQAVIyQBoCKEdKI4f66xCn2
+JZhpnhEvX/qC15XS5cGv/P0kpBHD5XK7qmf++S2xdH2TgixgSHdt1J/Z1W/ev0FII5ZL27fx
+MmzQNU3fRVxJ31fRTR9sZleT/5f3yhwJaYQx/t/JiCvN9KatYVoRQ3o0hNnzIVa76So6vdnu
+2RU1IY1g0pZAtH/o6Q1b8w/5efYf+lFc2ibcnnQK6fvv1a55+mcXNqSLv7EO/OLEU/NZGzcr
+zuGB4nM253fp28azv1k81weKz9man2klXTzPB4rP2ZrbuKWTDwoUz/WB4nNK80sfXXF7nWQW
+2DuFDOnyq6jrXw5Qu+fmszbuVZ7DtvJzyvNL/2Cuq8zyP/5PK5/rtvJzyvP7uVsf0uXz3FZ+
+Tnlu922qk+dzd8rnuq38nPL8hlvj388XJhgypJPFq6kH/yCm3fNZG6/AYg47LJ7D/CwW57nD
+4jmVzi1ZnOsOi+d8aH5fE9KPbtcuP9+122vjNcjPJe0/Nt38L3mTnevyOdu3nfJziTS//Dwi
+zS3Jz6Wm+RHSB5Gf79rttfEalM7lft7pBZWmW2zN5M95dNupdC5R5lc6jyhzS0rnUsv8COmD
+yM937fbaeA3WzmXYr8v3Xm/y5zy67bR2LhHmt3YeEeaWrJ1LDfP7mpD+1H6Ryu75rI1XYDGH
+ydje1Qrz81icZ6C5JYtzrWh+3xPSB/9ygP3zWRv3y+fwyr4f8/PIzzPS3JL8XGuaX8iQTs0r
+XvRfuobxAJ6ez9q40eocNqw+h/lJrZ7nhtXnVDa3ZPVcN6w+5wPzCxnSABAFIQ0AFSOkAaBi
+hDQAVIyQBoCKEdIAUDFCGgAqRkgDQMUIaQCoGCENABUjpAGgYoQ0cDN8LOWbP3cB+C1CGkhe
++BZnQIGQBm6fakZIo0aENL7e9GMn176FA3AhpAFW0qgYIQ0Q0qgYIQ0Q0qgYIQ0Q0qgYIQ2k
+b3kufV8dUAFCGgAqRkgDQMUIaQCoGCENABX7f0+p5sy0ikKbAAAAAElFTkSuQmCC</item>
+		<item item-id="22" content-encoding="gzip">H4sIAAAAAAAA/4yTzW8SURDA5+2+ZRcKBWmxhcVSgVpR5OPR+HExDWmMxq8EDx6bFbYtRgQp
+Go6k3r159uKfYDx482qM/xLOB8GmJ99m9s2b+c28ebNv4wCgUF6gxFi38e2F7zrhcX/41gEa
+eyjR3rArNs22e4QNus9fvQ67E7ZAh+MtfEdOT0bt4VTMT1BcNHSW4FOKRZliqh/If3T+rWlU
+UVJUFVg2V6cn4zD02WdQEiNWtcn+BJjZjvmC876OyOy4Mkc8md2oifwCaHsxYyUBJlGsTzlN
+qMFdaNA5VozzG/NE4+JfAbCV1UQfJNjyDS2WUi063ipbvnuco4E5GtDEPABJ3mzmpgwg0EaB
+S6yeJbnYtEn/QX9kjRP00riJ9QgGAOvmEx5nloaMEOuXhcgQ8RJuA2wIkYFN9nzdoHKOpFWQ
+lX2dnBw268ucyzP7wefS8ShXpPDlGrYkMFeQgrfQtC0Fb3Hiq7LI8qIosC5J9mJZ5tKO+fwY
+g8twTTq1A+AobeAOdoa+1C77z8pwXfy7F/xQkcSlG1JFBU03ZeOKXAVpSvGWNKVKTelACFCT
+plShLkStIUR92bamEHUw0rbm+ba1+J4me+bweByMTg6PhuNBMHHZl6HrzuaDYBIIn1vEWdv4
+shc/zUOUTdZpFQum/dMHnEfucZ4uv1qwMub4gMr/vxW8NX1f76G09L5u6AMtm7mTcdANzYHN
+qL8ILKgUKF/NSVPKxyPOC8pSvo2pCspWvp6TRSMDc1QcZGb76IoQQ1EuM6h4xBAcpTwUHkOG
+w1eQ4fA4Mhye4L1QWWUGlSQxBEu5yWfvB+G43w3eSIM8Lpv614M+PrQ5/SexRXcvjPj5xV8A
+AAD//wMASsDiL7MEAAA=</item>
+		<item item-id="23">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</item>
+		<item item-id="24">iVBORw0KGgoAAAANSUhEUgAAAB4AAAARCAYAAADKZhx3AAAAAXNSR0IArs4c6QAAAARnQU1B
+AACxjwv8YQUAAAAJcEhZcwAADsMAAA7DAcdvqGQAAADeSURBVEhL5ZNtDsMgCIY9lwd6z8Np
+uAyHYcGpA7d2o222H3sTkwLWhw8t+iOV1fEt/S1YlGrRUvoCNy/D+SqpxH9PKVRsoErxeKE6
+E7lSH4FX3xVKgFkx2l6grQdCWrtN1pkZH+OBYoywj2qOz0PCTN2ayXSQ77wQdIQZ9f7d9r3+
+BtDsJ/B2xQ/7cdFY4bLYB4sSSKXbafB4Acbz1Zr2wFapt9+CW/vXW80Ic7PkwJbQFngd1wTn
+37HFZj4hEXeWv1xts4u5sxLq81rdCR0DM8LNPqIUeLb+LDULvlI30GHrTPPd08AAAAAASUVO
+RK5CYII=</item>
+		<item item-id="25">iVBORw0KGgoAAAANSUhEUgAAAC0AAAARCAYAAABJoiVMAAAAAXNSR0IArs4c6QAAAARnQU1B
+AACxjwv8YQUAAAAJcEhZcwAADsMAAA7DAcdvqGQAAAEGSURBVEhL7ZXtDcQgCIadi4GYx2lc
+xmG4iGBB8XK9H22alKRJ6wc8yItN9EBL88AT7IW+ygS6UoZEKX15IFOdd99k5qQ7OGSPVjNQ
+wuLG7jYnj4Ix9Dx2t/0BXQiHbIB0iiuySAoJVXYqr5oJzBpXxIKhHBvXGMdyFrpLSAN1Z0ga
+t6AkwWC7dwPKkHZOffWD4XVt3CWMJ6EtQPC9h7YVOJK0fbRWdLJRhbPQ9mT65I/Q0Wmyg1G5
+fcOLHHmuvTvo+PZgCRz1NA4kCchUMhCWtn8HqonJ1ar7bRJBFVEq4OMP6OmelkWuAcJGkoBa
+Ol5jfEWNuGlkCbjKaJFXevQf8Vn2Ql9lH7PjfOiYsrH1AAAAAElFTkSuQmCC</item>
+		<item item-id="26">iVBORw0KGgoAAAANSUhEUgAAAD0AAAAlCAYAAADx5+EfAAAAAXNSR0IArs4c6QAAAARnQU1B
+AACxjwv8YQUAAAAJcEhZcwAADsMAAA7DAcdvqGQAAAGWSURBVGhD7ZjLkcMgDECpSwWpHqpR
+MxSjHSGMAYPNHrIRi99MDoHE9rM+VuJ4Q1y7sAOv9C78C+nggR1Suzxkeeko7Nxe0sJ2kRZe
+6QmMSwf24LRm21ch+c+k53ilJ1hfmrCb8ndMSp+1NXlc00xIE+Mv7uIKPEhrhMGHdmNpTumy
+No7IBs/gkBGfakazYbhtjCwdiFjjKQLIcv3aFZFJ3zA8is09V7/NJb0JTzGRLlNb9j6R6pcb
+9MFXPF91dknxm0nnWXq5SEtaAx9OIYSU0sdavb8yWVqi2I1M0eDGwVq0ke3EK/09Bg2wqpfy
+M8+9Jf+NdByHMJefEWlBpbJn6iXn4xOzaOw/4NNccUX7k84aaaE6ll3puxE4TYrdvlk9cQpW
+iLSmZ+fidZNhEGn93uCGJMxJ9+u5gbCfAROpL5iTjq5Sg8MLJ8Zqr54RYqSH31VsSt+MvCQ/
+gNrFkti0OmURPGNaNCvdRjB+wsP5vpBouXTvJjuMSNf1nCOcR2BguDzHO9EsqMfqOjuMSP8t
+r/QubCn9AymoRexgWOjuAAAAAElFTkSuQmCC</item>
+		<item item-id="27">iVBORw0KGgoAAAANSUhEUgAAAGcAAAAZCAYAAAAsaTBIAAAAAXNSR0IArs4c6QAAAARnQU1B
+AACxjwv8YQUAAAAJcEhZcwAADsMAAA7DAcdvqGQAAAH5SURBVGhD7ZfbFcMgCIady4GYx2lc
+xmHoMdGIEKNJbeoD3zl9yKWA/BHQoLIsht9Q1kHFWRgVZ2FUnBcJzqIxBo2x6AJ/KlFx3iI4
+hKTIJhJ4/oZAxfkHHtAObB0V53UCOtffNREV502CQ7v1HKM7Z1W2nmMd9uRRcf6CR1BxFmXu
+QBDQ2b1WDkyA0/Bw7U+OpB4h1fT8y4/LGWOs3o8iY6C9pZxnqH/xfoMBcdKCBw1OIy2w5fZY
+LH3Be6ykAkjXcQ0pUZvdsUNgj9MYhK8cw3064uw7ZuaXNop3Dt3tnUMJ6CDV9SpJJHkTEDF4
+INd7/pohdijiRKO0JESLaVEA97bj13jYFnS/rBHIifwoy7vRxscWxWRfebTRsp/gMfDruIZz
+f30OcYL3aXqIX9Ye5O4IYrW4KDOlH4mffHmAckj7RpzggO2OkfIcp6gkUFzvwETFY4jXVIwp
+4mRoQmY6KnTE9O5I6nNxSEnLdzaxku+rpIcokEXL/t+CxzAzZ7U4Vb2Ujs8ddZJ9k+iD25E+
+d3h8BV+Xo2oXdPpAFudKQIKI4Sc9hzXKEEIqZfne3EY6wuOdk3rWgRgIWna/L2tiWhuw0eIQ
+R3yx2SEZFM4X9DsqcXjPowMMC6yM0IUtiZc78cFA0Irh5JzzBNFzlHVQcRZGxVkYFWdhPjOx
+KfEXs4LJAAAAAElFTkSuQmCC</item>
+		<item item-id="28">iVBORw0KGgoAAAANSUhEUgAAADkAAAARCAYAAABn5wTeAAAAAXNSR0IArs4c6QAAAARnQU1B
+AACxjwv8YQUAAAAJcEhZcwAADsMAAA7DAcdvqGQAAAEkSURBVFhH7VaLDcQgCGUuBnIep3GZ
+DsNFBEUaTa9tcv3cS5qcBep7PDQH9AKAf/FE/EU+BcdFLpEQkOLiAz8EcwIC4XVQZKJgPnYN
+ZE7Ch8WGoyIv6GQKBCHJYqGIYEQq2aRWA9VchrrmnKsivat+nVNR6oEAI437Umr7/beB9zCF
+KVSRRoBsXggFKumlI1rLhRqzTnpXu3XeQ79HtKQ0EakQJ2pzzTPoQOaNZqyMSE+Iw62bPjYS
+NsurzYGOxNnYIVLWec5H5Ee/fV6FTk1zdYzvndxwJs05yMn13AixNq8tthpJ9w0Ti12Hvfiz
+4G5XjGuRrVuu0128P6v2nY4kP4hSk2P24po4wdh/8TAq1yJ2Mq7PwZtE2lHaciHcC8f/8dwA
+Hw23sNmV++UtAAAAAElFTkSuQmCC</item>
+		<item item-id="29">iVBORw0KGgoAAAANSUhEUgAAAEYAAAAlCAYAAAD/Tp9wAAAAAXNSR0IArs4c6QAAAARnQU1B
+AACxjwv8YQUAAAAJcEhZcwAADsMAAA7DAcdvqGQAAAH4SURBVGhD7ZjBrcIwDEA7VwayGIIR
+OGQL7hxyYweuKCc2YAMjx0mapHGLECCC/CT0aUKhfrXd5E+odJnaAYVRMQIqRuCvxXhrcALX
+Dj/F34oJUqZJxfTQjBFQMQIqRkDFCKgYARXTwwE/rl98ZL9RjEdr+EJeuI6f401iHMKLd+ZX
+eUrM/X5vhwo4U4z17cTQVGIOh0NXQqrVqm5ThniLZgIE2Kpnzipx+seoxByPx/Iwc7vdQtDe
+OeS8oCABKUbu/ICOD9BsBj/3osVr/cSvssiYxH6/x/P53J1zMAdPYsoyorlPlNVC4gdf4ffK
+Hy+Dp/eXyyUfk6gAlVNxZ9u1wraYATOGLo7KiTIlXSzJob8sjUrIYIrbex/LJ43V8yNTible
+r1nI6XTK73e7XWjKlA3dO1w0ZfmmD9x8lRkVIzCQGKFpV7VZfma71+V/f6bvcZBLfSAxBAee
+XcTeNi8dIMsI/dDYuO5awv2S12JxoPquscWsbUfiirzb66snacG/ZAyXQidAnkQjZAyfJ0iL
+DCmm318aHPQz6YkyI4YUE3xQTxCDcwjVXL2GChkjnsuMK2Zl++FoU9sOloRG2ylBbxHi4NBi
+2kwIn7BmPi4CbVk8lZosG0hM3V9ypuTtiEGzWOd0sqKg3uLUWTaQmO+iYgRUjICKEXgAEa5T
+cJaA/RUAAAAASUVORK5CYII=</item>
+		<item item-id="30">iVBORw0KGgoAAAANSUhEUgAAAGkAAAAZCAYAAAAyoAD7AAAAAXNSR0IArs4c6QAAAARnQU1B
+AACxjwv8YQUAAAAJcEhZcwAADsMAAA7DAcdvqGQAAAJPSURBVGhD7ZfLjcMgEIapi4JQikgJ
+OdBF7jlwSw+5RpzSQTqY1fDyAMbGjjeOpfmkaIPjhWF+5oEA5ucR5QPm92CRDgCLdABYpB2w
+WoIQAoSQoG35aw2L9G2sBhWUcWIpU75RwSLtiVEgO0KJRdoNC1rPRxHCIu2B1SBdTRIcSb+O
+q0lSw5xMLNKuGFAs0o/z/cbBgpY+z3Z0lYswanrOupU1oELOj5/483BH6asHvdQ20Noz3Ifo
++tX7DTYSKTilc9FFhI22pk6bpi8YA5lkSoUx2hkc5ubtu0zOMWpDtVa0YTldIr3f7/IRwUfQ
+lqeSYrQGvTiSKBa0Cnk/cxZx4gZUNhhFxt5HTRNnyES6XC6jgsTwdAvTNIKrho0rtSyEuzDK
+bWx5uiOQG35KyX7SxsFCUYtTj3O05g+UNpRj3MP4evNkIl2vVzpMvF4vJ4A1JnQieAr9Rrwx
+CjPMRGoa6lX1qV8ODJe9T0SyWhXR0pOasesKQuGeOjqw0gYcU1E2EwkjKXI+n+F+v4/+Rp22
+pTEZRifnrheJpLr4xIkWDs2U8y0KJUEW/9+itGFLvzRFwu+PxyONUTRHlmtr48aNWR5JOE/5
+bj2vp7RhwORpKouKmToRRZoSklDZ8F81CR2BKQ8jKDoGhcK/XsC82FprQ4qLz7YtxpHVkRRq
+WqJqHFrzfp7uqu6uY44WmUjP5zOJc7vd0vfT6eQaiup0R6NIQzG+6c/IRCrrHm1misWH1nvA
+OXMyMlc0Di0bRu5Ja+hqwZl9YZEOAIt0AFikA/AHDQjPloDLmLwAAAAASUVORK5CYII=</item>
+		<item item-id="31">iVBORw0KGgoAAAANSUhEUgAAADwAAAAlCAYAAAAeJYohAAAAAXNSR0IArs4c6QAAAARnQU1B
+AACxjwv8YQUAAAAJcEhZcwAADsMAAA7DAcdvqGQAAAHlSURBVGhD7ZjLjcMgEIapi4JQikgJ
+OdBF7jlwSw+5RpzSQTqY1c/LYzDe9W6k9ZB8EooNeejzDAxB0Zuh6o7R+QiPzuDCnqxWpJQi
+42LPwMKOjFKksmlCrPDz+ay7GDGy2vp6YP/Cp9NpUQ5pikbOlOvQEFFvSStDxrC+/LnZt+yQ
+8/lcdwUej0eQ8c5RjCNS2BDUvNWkjCEXb0hLmsOIcOZ4PNL1el0cc2aSgjBPZ4zle1HCuL7d
+buUeDyCAtGZpGyM83YsSRtoirRHZPE8hjdf4MJDKmnJAvfcpjXPffHz3wvf7vYheLpdyfTgc
+wmKG6DWLFmCLGa9MlXCqXQv1a05b0KXAhCGRQj9LiZrlgi6FSXhVMtMv6FKIwqlWzebBxoLe
+EjNh9S3/QDfCWwt6n2m+N+37D7+crnDmpwX91TQP5wUtfG/5hSXhDQW9j5gIbyvoUkjCrP6m
+ebm1oLfsfdF6Ez7C+4QvfH9bN0QIe2uKZFhbtE17hO2IEJ6Rdnu/XQtlCqcI4+9hU9tZwzFQ
+jTxhZ8pmJ5+AQDyfjEB0jfXR3eHIsPmbIwjpIYUd/rjUnUThJIQL45Skhxhh7OPLrs1bMqw2
+QRLSAEc/aD1ECDfb3KoW8wUqn4H16I8Mykd4dN5O+AvyYJQdAVOZFAAAAABJRU5ErkJg
+gg==</item>
+		<item item-id="32">iVBORw0KGgoAAAANSUhEUgAAAFAAAAARCAYAAABKFStkAAAAAXNSR0IArs4c6QAAAARnQU1B
+AACxjwv8YQUAAAAJcEhZcwAADsMAAA7DAcdvqGQAAAGASURBVFhH7ZftEQQRDIbVpSD1qEYz
+iskN4TYir/3w1zOzMycieCV2z9FhC6cNh3ccATc5Am6iBEwUnCNXnpDGroFM0bPf0u0TKDay
+E6Uw2zo5et6PMa72KePK30IIWBboKeYahbxrvyeayE+ivwbFRva+VrDZ0ucj1W1Uv0Dd7S+U
+HLjwR1wCLkXrcBb4tdNHUGxkZ1KMFEEGFpHkuJKpsq0z8M7fggVsp9hTtwZN4Wp3WzuVEJ6U
++UtQbGQvpFCFQyWsBdKC6H7d1v4WMANzSpzKtXw4lXmCQIkbuHTEfTU99gAYG9nrHJFjIQE5
+Ca4y1IJowe78LaCAHbm4Lyn+FBQb2SnF/1qhgK3vOsBxf5OAN/4WawHLiXxK8a8ZOMdG9nGj
+/Nhraai9FHTsAcPfYiFgKV1R0jkrn7F/GxQb2QWrDKyo0uxAAYG/RRNQfP+1O2Y64T6ReLlY
+c2+BYiP7v1vY5T3Zx/VPE4l8Seq9Wf6A809kkyPgJkfATY6Am/wAw+4uGNnfzBIAAAAASUVO
+RK5CYII=</item>
+		<item item-id="33">iVBORw0KGgoAAAANSUhEUgAAAFoAAAARCAYAAABdN7utAAAAAXNSR0IArs4c6QAAAARnQU1B
+AACxjwv8YQUAAAAJcEhZcwAADsMAAA7DAcdvqGQAAAGwSURBVFhH7ZZRssMgCEVdlwtyPazG
+zbgYOlhN8ArJqy9tP5ozk48oIlxFDXzzEQI23LyHW+gPcQv9IVyhcwocUsZmRWGKgUMIfGj2
+BdZjz5xC4r1J/p92r/nLnCJxURaO0JkpRg7DpJoWwOHk32I1dmmPTJs6Il77L8Rx6NM4/uqY
+PQZT6ELEuTnA8X31oj3r11mNXapgsD8Ut+P7q+S0LYAhdGGiZ2ehyAFKoK9UkvK0VtJCJuwl
+6I7xxHmFxdilXdtWO4jXysHzt7FXxSx0IW6xmqtaE0iJs9i0gCb/QMm5JYFnoMV+3k3f6URr
+sT/bwTeMt3Lw/Gl6pUxC18GQoC4N6df/4sgtHWAqz4tZjR3bK8ZCCToHHGdp0W1A6MxkGOoS
+xNW3nJuo8+qY1R29HjsKVrGEhhw8fxpT6EJpWsHp7BwCwJvaY7Qr5XTAy/wndhRsth3ta7fk
+4PjTwNGhd5E+Q2F39d2hLgaMz6K+a0935upleEHseBn2J5uyc3Ow/G0cXYY/ylvuj+Pn3a9i
+l/4y7enX1+4aofHdOXwXBv92pNTPnp9/YX7GXiP0zSkP0VKO6VCU4uQAAAAASUVORK5C
+YII=</item>
+		<item item-id="34">iVBORw0KGgoAAAANSUhEUgAAAFYAAAARCAYAAABHC1sjAAAAAXNSR0IArs4c6QAAAARnQU1B
+AACxjwv8YQUAAAAJcEhZcwAADsMAAA7DAcdvqGQAAAHASURBVFhH7ZbbjcQgDEWpi4Jcj6tx
+MxTjkQkJxhjCrJL5WHGk/CQ8LtcPEnjzCsG+2DzDNvYltrEvMTSWIHAAsq8ViTEGDiHwdNiL
+JIx5/xAiY3K+DYURQ55Xn2toQo7dmvWs3l4eA2OJMYpoYF9aETYU/gMSMpQTWhMvw0f6iJpz
+EZznlHMV47LBx/uEcJmZEy4i33nrGpsQWbYW83ptR/TiSth+BUGnx5o9JjFCMYpAzTnO2S2h
+DJ/hGJsY8ZiWxdnolIVBIjfLCo0I1qW3MmeZqrd5u2rsJPMlO23A8vmtJw69sQn50plNbHvK
+sTlINZXvTlQNiagIkSrwoq17mHmmi9deaQ2wJo3QZS5z9DqusU51eHTG1guhPnqhpc0HyNiF
+s37NobkN2Jqxqg0snY0YFrJVMMYSoxd5tZgV3G8+oOlflr9m7ElfCVanDzHoMTc9tl5y9zTG
+6rKomEusaQ/qFp3SjkvpdsJ3OEFbMpbAVJD5KzAJpT04+/KIYqzOGB0Vk0nnRuoyutMu5F+U
+r7NwTtOy7Hr6sjy/OfeBm4HOf2ynfyGZuh67eYZt7Es8Y+xVPt5zXzb/kWeM3XR8ALRHDOEN
+NspAAAAAAElFTkSuQmCC</item>
+		<item item-id="35">iVBORw0KGgoAAAANSUhEUgAAAFgAAAARCAYAAABZwmuQAAAAAXNSR0IArs4c6QAAAARnQU1B
+AACxjwv8YQUAAAAJcEhZcwAADsMAAA7DAcdvqGQAAAHqSURBVFhH7ZZBDsIgEEU5Vw9EPIRH
+cNFbuHfBzju4Nay8gTcYMxToMMy0pdaoSV9iSikM3w8DGNj5KIZX7GzLbvCHUQ1+Pp+86i/4
+Nd2qwcaonwDAQ9+Z0MY6/u27rNPtwBoLYxW+D+3M5B/k8RzYrgdPWqhqdKFx8MmBv0e7bqzv
+oM+uoGnx3ffQFd8oSrzQZ5wsTU0QWqfbMGOdPOJP0KrbWbaaJ01N6PECzmbjC4Mfj0cQeDwe
+w/NyuYTn9XodGsTZsXZJ+kRwsJRuap9hNYifFrBaN9bTlA7tmFZJvxYvM2ZBYXASl8oIrgYs
+3+938H0HxlpwGC+KqWIzvHPxD/B9TmLc06rfxEBrdQ/1UoqPK1jSr8WjpMzIBt9utywO4eXT
+6RQC07TAIGqaMKpU3Ih3dPP6gLJFUP28n+RDapPV4ExzcbSchNIZlwKLkD1pmvYV/I5ublRA
+Mpjp1+JRKoMRFHQ+n3MZoalWDs5PX42ynfezHZpZq5sbFagMFvQr8SjVFoGgqMPhkA8LFI3P
+fFgMPfOq4tokcKD5lfjeIbdaNz/k6P03tlP1S/EyyiFHwY7/SKvuj5wN2jWN0ir0V2jXLaf4
+auIVLs2ZqibtabPwu2Px21D4QhbrLsCUnrtCLqG+iqoG72zDC7pB6XTEu27+AAAAAElFTkSu
+QmCC</item>
+		<item item-id="36">iVBORw0KGgoAAAANSUhEUgAAAEYAAAARCAYAAABgpdrLAAAAAXNSR0IArs4c6QAAAARnQU1B
+AACxjwv8YQUAAAAJcEhZcwAADsMAAA7DAcdvqGQAAAGaSURBVFhH7ZbPzYYgDMaZy4GIQziC
+B7bw7oGbO3g1nNzADfqlgAiVCub9/iX6S4ykoC2PbVHASxZBDS+OVxgGVpht26jpUbDCCMFO
+AYAB1Qi7Rmo693sY1YAgAVibwNgaUCae0SCtHS8JpbDZ3fPCeAd/qUgsQByHUSC9GlQ0oyQR
+6hpu99bpuZxcpjR3PPwgdPMJWkZxHtlSG3sizLqu9uGu6+x9HEd7n6bJLTAKGiFBSp+SXFAx
+Wvr0vfFMJbwwBpTK2G38deIkwuxi7GMEswbHy7L4QCRo9OmdZOOKMFqDCwO/Wq62j351ugov
+zwtTyg4ujpQgzDzPQQw7QcZ939tAYmdacs7P4NrTHj4kL4zD9aC8ABo/LjUSwu4xI6gY8XgX
+Jg6kWhgsJ2YD358xO1xmoL+cPeVUSsMwhDESl5Irn/0YRMf0SMyRrjOm+EA1l8JwHyNpyjyJ
+MChC27ah+aJIeA/NF4maac4vBbPqThZUEzd1/87jH4b4yawtcXlcPxl2968wDHuvKeKP7aRc
+wlXTg/4nrDBP5wshix6HCi7W5wAAAABJRU5ErkJggg==</item>
+		<item item-id="37">iVBORw0KGgoAAAANSUhEUgAAACMAAAARCAYAAABXaxX/AAAAAXNSR0IArs4c6QAAAARnQU1B
+AACxjwv8YQUAAAAJcEhZcwAADsMAAA7DAcdvqGQAAAClSURBVEhL7ZPhDYQgDEY7FwN1nk7T
+ZRjmMyhcig13qL3oD19CYj5TeNRKeBC0D+7klRlRZRRMBKorSa6vTZ4ELY0kSwKxrs+mMxmS
+CDU3KNiHIawi5aLzMhkiLgzjYGe+yWyf0dfMEyjT2GrbzHXLb9jxB5nzDGQAZfsnfdKJAQ7v
+TJtuhi0vgj/2u8RQplAOtzfznbJcHGDlroNO5k5emRGPklkAvxKuOmZiQRAAAAAASUVORK5C
+YII=</item>
+		<item item-id="38">iVBORw0KGgoAAAANSUhEUgAAAGoAAAARCAYAAAA1xDmVAAAAAXNSR0IArs4c6QAAAARnQU1B
+AACxjwv8YQUAAAAJcEhZcwAADsMAAA7DAcdvqGQAAAFYSURBVFhH7ZfhrcMgDISZi4GYh2lY
+JsO4gpT3qGvDlbhVkPik/rlcbMLhKnG0WQLHhc092UEtwg5qEX4X1BHJO0fOeYoHvyiA+DWP
+lV4ueXIhvYoonbp/dDxt79egUqDZNfVJFOpCysIC9dsgfs1jpT83Km/i1KbodREP790EdVD0
+7jtBpdA8LNAH8WseK70qsxM1qIt4hIk6TSVB9QTl9IVmAPxhU3Dk+Zw3IH7NY6VX+HUUfh+v
+i3iEoIoNDIKF2v6Um3PDdgF8QRzEr3ms9ArfTJRRXcRzMajPGS2Ig/g1j5VeWTiozydq9F/8
+BuLXPFZ6VSaDGtVFPBeDmoG93fhI+jxlEL/msdJPpoMa1EU8SlDn6OmTcTHI8vopfS+cdT0v
+LPmf2v8hFDyWej7x4r9FuxedfZHqos/Aev/ug3dAitKJ21RuEdSRIqWdUpdbBLUZs4NahAdK
+A5j59vrazQAAAABJRU5ErkJggg==</item>
+		<item item-id="39">iVBORw0KGgoAAAANSUhEUgAAAHIAAAAtCAYAAAByBT9fAAAAAXNSR0IArs4c6QAAAARnQU1B
+AACxjwv8YQUAAAAJcEhZcwAADsMAAA7DAcdvqGQAAANfSURBVHhe7ZuLkYMgEEDt4lpIDRZE
+H+nAamjGYrgBjMJ+QHAxangzmRtNRNnHAio3mM4jGOAOWbRRw2AG8FEa/q6zF61wPAelTxDZ
+rTXGx7iLvD2FIudpdClchoRI2z0rU17KbKaR7obo34xmmoOvCFwMwnK0Eh0m4hhro8bJZC6p
+TORageKrPirSSswHmMeL2mKjojF6ntRatht7EoHzY1PQoEBZRyFjPE9mzDbiApGWb2SkDd6B
+w7HIZXukWkYqaO47okFlM3I2k+IbB4SMsW0wcF/E1UXa4MEM+QRU2797ZsCxSN/qCSH+S3y+
+9St7HCM5iYBIVwfmmh0XF4nPF9zKLAHPBxiMk6lr0YrO1B3dLo+EyFzP9HWRzGRkCbg9Hwos
+6uK83O0UcDvISNtFsTLgxCIux9WdPRaSqFemDC7GZCxWvi4yDXnxpMhUtxN3rbZlozLd/lRW
+L42AOs88GYV2hshkJBmLlRuIROdzIsEsNNnK4WQHZqw/z7qdEINmrSiLKWREynWty1Q7O84g
+6kWSk49F5NZdpTIp7uLWFr3WZTQj6gKJrAuIH4+lzv2hQCQbY+HJTh0HRFItEXWtP4D07Ucd
+x0SiMfDXRKbubVduIdJiuxZbmfBNSq5yT2Dvo8lTRL7N6/WGOzuivM3rT7UWKZGRnTR+9hyJ
+jGdwZZ+NcIrPi4TH98++D4YQKQ8vsiPFKSL7GNmePkY+hFNmrV1ke7rIh1AtMnyGmbthvapI
+5lUTca3cg2yIfzcalJNdPSBFpciSdS7XFWlJr+dxv/jIydQBvRkhympHpciI7LPAG4lctuF7
+v2xGcs9/r56RMbnngSeKbLSeJyfSH5eKQWskRCZexHrOEtluPU9OZH54aY2ASD3lKnCWSKqL
+g6sB4Pa+9TxY5JH1PC04KDJaIsHybZG4q9zYt54HiwRUr+eR4oBIW7mt0tpM7AWfLRLMQpOZ
+Aic7MGOXX+VELo2gfD2PFJUi8b91Ea1x5XyR23XtHx+p9TxuF7uOBlO+nkeKSpFlnC0y1aie
+Shf5EDiRxfdjKcJ1NtunvjyO31nPg4c28j+Wa+7HOleAz8hoGt8iizqS7BT5i2PPvWBEltyP
+da4AK/I790SdWhiRvSu9G13kQ+BvP3qXeitwRnZuyT+UcroQVf3sKQAAAABJRU5ErkJg
+gg==</item>
+		<item item-id="40">iVBORw0KGgoAAAANSUhEUgAAAGwAAAAlCAYAAACnMQxpAAAAAXNSR0IArs4c6QAAAARnQU1B
+AACxjwv8YQUAAAAJcEhZcwAADsMAAA7DAcdvqGQAAAMJSURBVGhD7ZuBkYQgDADt4lu4GiyI
+Pq4Dq7EZi+EH8BSSkCBG/nzZGedH70TMEuCUH2znVgzwQB2zNcNgB7CZGX6vU8pscDwHMysK
+63YuJsS4C7sNBcKWafRpKKMhzHWrxh4vZbHTSHcf9HdGOy3RRwT+vuNyZqPavadxna0ZJytU
+SRa2VbqopmeFOVlyIPMEIXsMTDKGLpPZyvZjAxOgMHZEDQeUdRYyrstkR7GxCsIcrTLMBenE
+6VjYuj9SLYALjv+MaDhihi12MvlGACHj6hoGPJbwLcJckGCL/wRudn9LZpypsNCKicCHD/H1
+to/ceRmZLArC/D1k6uz5EmH4GtFPhDWwciDBOMbVZTZ05hV0l3k0hEk9TTNhmUnBGlh3DRRA
+1DUFifsl4H6UYa5ryQYdDvBpOf5+s+dCmPsSysjFlYzFRjNhPGQlSWFcd5F2ia6lojL9cS5L
+V9nUdZbJGnQwRifDyFhsfJEwdA0vDMz62FYLJx0wA8N1tn1GAJoloqyk0BF2rktcp7PimOCp
+F0ZOAlZhezfDZUbaNW0tdKv/aEfUdRFZFJE+FuKu/eGAsGxcFSYd5ZwQRrUs1CU+AI1pfTnn
+hKEx6mnCuN+GG18lzOG6BFfp+Mm/dBP/gdJHcqrC3vb1esODHVXe9vVjtIRpZFiHJ8xWE2Hp
+TIreduKpc14YPL9vZRuGEFZPXlhHC1VhfQy7nj6G3QzVWWIXdj1d2M14hLDMKxCirrkHspDw
+bi4qR3wbrcUjhDn49R7+Gx8Jwj2gJ/lEWdfxVGHrPnzvJGZY7vnmn2fY4fUUjobCDtevbL2H
+JCycV/LM7ypIYTXrKRythNXUr2y9hySsfr2HFqQwKvXx21tMK2El9YP7Zes9sLAz6z2u4JAw
+3IWk/LUwrn5l6z2wMED1eg8tWGFgViW2rNbCjtQPTjpgBq7fkoStso+v99BCELb/buHGhw/t
+hZXVT17v4Q9l11lgjq/30IIVRqQ+S2thR+v3H+jCbgYprHY9RXzevuk7rK3f/bj4PzA7rfgF
+H/JQSwrsidgAAAAASUVORK5CYII=</item>
+		<item item-id="41">iVBORw0KGgoAAAANSUhEUgAAAFIAAAAtCAYAAAA9WDyPAAAAAXNSR0IArs4c6QAAAARnQU1B
+AACxjwv8YQUAAAAJcEhZcwAADsMAAA7DAcdvqGQAAAI8SURBVGhD7ZmLbcQgDECZi4GYh2lY
+hmFcAQnlYyAcvrQCPylSk3CBe7GBngUwJIjyAvMZLJIIFknEokgLWgoQwh0KTHn7IJZEWq1A
+2/C3UQKE1HCdHseSyAyrQR4clXQiwYBikQRYDerO8wMhE2n0ufOjg0Sk1RLUqTl9sSzSSZQx
+pQ3oQ9N7SaTf8vg95H3IuB1aI92fjp/pXmYcg0sNo5AMSZ+ZHFnDuX5T5kWig6RlZn8aXmay
+WzDKi8DHGETFe0XbmX5LD5Mii4FMY0GrzuAwevtTfw+JnObLLscfzn+npoRev9VzpkQWqYGP
+dMCHIhuREVK69WUxcgHh88iLCDcb/eIeJkQ63Kb75Yg0Co+YJ+lXgUtA6fSLeXhBZGOSd8dQ
+ggGVtcn79xHVfUY53iQi3fzY/Gy/3/r8FZEpcxFp1CBt/WKBpGbzv6w8tV1EY1E37Bfx8G9F
+Zpv8phhk1a6iKaVcJOrv86zf+nOTIu+BD+aXJs9Ezu5P8/ataMqnmBiJ1xbI9SGrKajdb+lh
+WiSDwyKJYJFEsEgiWCQRl8jOpvlelcrrfMQjEcmswiKJYJFEsEgiWCQRfyByri5CV4+5Wrrn
+IddXeV3kTF2k+mVnoR7jW9wvBX/AEq+LzOjVRb5Uj9kmIjOadZE7ehqSUZ7VY/YU2amLjNK+
+5lk9ZkOR5S/Z79RjthM5rIt8qR6zlchndRFk1a6iOKVcbMqIvVrtIvKv6jH+Ujxvz6Gf8rrI
+XWGRRLBIIlgkET+cOBBCHP61ZAAAAABJRU5ErkJggg==</item>
+		<item item-id="42">iVBORw0KGgoAAAANSUhEUgAAADoAAAAlCAYAAAATO/pmAAAAAXNSR0IArs4c6QAAAARnQU1B
+AACxjwv8YQUAAAAJcEhZcwAADsMAAA7DAcdvqGQAAAGQSURBVGhD7ZiLrcMgDEWZi4E8D9Ow
+DMP4yfwx0IQ26FHKlVAVcICDbaJa4I9I8I5ddUB30xKgRkkUQrgGGlED0g+zQiW9Td4Kw9xG
+ojJpZBy0uYn3pYE2BRin1GA32l7DgcQxZmsURDg7r1QYWAdB2UJdGVSQFunKKJTs5K26h8nX
+d8+ymiDMnQ5wAJSFTnsnXvdAXchm3rxUCerebxyUG0T5vkc1Qjesct0D5eF1rYHD1lB4+kHQ
+zmVBrQNjPdIZc+LrZR6l/Oy+qxHY2IOgue551F0mjdAzCqHqtANF6FJEtPJTQ50O/wsawrfI
+09obSfwyqvdDURKfswMbBA0bu8iPAVBSnNO22htOZWpET/pPDEWGrFInRcsw6LfqgO6mA7qb
+POiLj72/Xav+L2oZ6P46oLvpgO6mqaDP1YK8Jc3X6L+jaaDVv5IPakHWIhxae4JLzQGdVAta
+zqOzakHLgc6qBS0HOqsWtBzorFrQeqCtW/fDWpC1WhGU9FQtyHbF534Ov9JU0JV0QHfTz4D+
+AZq1BGPSFXq9AAAAAElFTkSuQmCC</item>
+		<item item-id="43">iVBORw0KGgoAAAANSUhEUgAAAIsAAAAtCAYAAACeXJgMAAAAAXNSR0IArs4c6QAAAARnQU1B
+AACxjwv8YQUAAAAJcEhZcwAADsMAAA7DAcdvqGQAAAN0SURBVHhe7ZoLroQgDEVdlwtiPa6G
+zbgYJgV1oB8+o05ivCcxeTIoPnptS3EKAHQy8QYALCAW0A3EArqBWJqsYZmnME10uOD5zy8C
+YmmwLi4sa/rbuylM8xK209cBsYywLmF+sXeBWIbwwUEsoIt1CW6PSS8EYhnAL+/NVwiIpZN1
+mYN7a/zZgFg6IKHMR/jxYXlpKIJYGsTlcqyx7Md8LKXPkddv2vckwR7PQC7OO8XT5ffMjqLj
+2Lg5EIuGaohrGanfJMFmqzDvorH1Z0xiOH5jfUfG5fMAsQjYZA+zhsVVDKBRq9/E3xQPYAqa
+P386/4bRjNq44j4QC4O5cd0aDX4Ui/GGp/BjGVSjNHK6XhFb+tEYV58HiEVAhbc/exbv9De/
+J1QIdEOrVMbV5gFiEchJamMklnQ0De2DK/qU40fPUL0Hf97Ms1C+Yl5bH1eeQywKcpLGGPMs
+3jVCTExQlTBiVpPLMESeSfMezXGVeYBYBHKSxugXS1HoM42vrIaEV8jhian8f/rGlddBLApH
+beUnxfSJZbR+U/a3vEIZDg+Psi2faYxZhEt7XD4PDbG0CjjWLmxN+VeQVC8mJW+/dfx3UhVL
+vYBDhmECytf+1TX8FXB3u+ODk43gAqpiKWDGJ/GUNlGMR+7vNsMp4+3ti2gEF7CJ5RtunE+u
+XGTQeQFHFHOstT21a+FrRyZR/UAs/ybzLHtYMSY7K+DEtb+wkm546YE0KnUK82KI5d+UYcja
+h2AJa7lln/VRxKL3vYIeseTP1BakaMdxHHF+vpNMc0vhRYYgXsDRBXBGLG1DaugFJyS4d/EV
+C3mVOMllnqEVcK4PQ7+hbbLdOd7bKRNcmuUYiuitdsFZhSOR4CZ4EYcLT6ILbARe3JKeBlxF
+/9KZ0fUG37p0Bv/mZ7GoRbmc24ty4N+cEAtBYUYThLUN8BbyhL3yQm1c933t1lPNKc9zUixA
+o75NUiJ2lE98Xxt77MLTb3AKiOVuauHYqmupnoXgtaV0zpN6eJanYqwc009y6V+nFEu6XooN
+Ynkqle9cWyFKwvIWQxAQyyPh3/WUdaVo1KpYeB0q8yyV72shlgfCt0kEN31fC7E8DG2bREOs
+hoQ3yuEJLvc8Wy+I5TnwLQjVe2SU/S1vVOYr2ve1sek4t3OaX4FYQDcQC+gGYgHdQCygmw8n
+as9bhuYr6QAAAABJRU5ErkJggg==</item>
+		<item item-id="44">iVBORw0KGgoAAAANSUhEUgAAAG0AAAAlCAYAAABI82dXAAAAAXNSR0IArs4c6QAAAARnQU1B
+AACxjwv8YQUAAAAJcEhZcwAADsMAAA7DAcdvqGQAAAKTSURBVHhe7ZoLjoQgDIY9FwfiPJyG
+y3iYbgryaouws5KMS7/ETEQUpz8treEA5XUctEH5flS0F6KivRAV7WFOZ+A4jnhYD+At4A/p
+Bc5cfeqj6Vj3MeDOcmVv0USDfo63aGAL+ZHeBqPLY0RR8jXS93Q2CxWeaxwk3TYWjRitywnO
+FoN1OR0Y4hGB7sSg48dzwx6Qnl0mw6aikfAkW/ViTrQYFisvG9KKFu8XRI8XwainIR5sN3TV
+zIlGQ9iYX0wcbxsPVNFEW3USBTw6wgRP6VyL0PEqT8P1rHuvB0uuqWiiaDVznhYTCSG8nQ4s
+awwXmvCIniqtZ97ykKuiUYswJkVLIbJZ17iXFGgiwt8HvTefV+JvLFoy8mA9+YVoSH5mOLiX
+RNrwmz3sSvvRYw0Lz8WLJ0XDWSC9wN1MeoI4+9ifq9uXjv+dTIiGBiKxuq49SA3xPDSMJDxY
+3rgFQ9HQ3VvbCEZEt15mQGG81O5Y4xZcopUYa30MPSEUkaKOxuIiFLYLmVOGL7LzqGiUytNS
+GCzGCLUHs5YsAPdIiZv6p3uzikZpwyP5foai8dpBFk3u+wQzotXvNJ4YrP1FR3j/YgT87xgO
+S5YmC/EX0cYGlZALT01EopcFI5T16fnw+BnSx9iV4307bSKCVgghEme/Bc8SkQgvSlcmIpG2
+aJU8bx8+SPkFlqb8CmUomlhc1ywvrhXKhGgIhj9JmN7nrf/Hc3s/rp5ivjDHpGh7w77e/2Hv
+R+iRJoD8gCEq2ohFez/U0xYilRv3tKL19n6oaAtZtfdDRVtIMO6taLQGrTztZu+HiraSRXs/
+VLTFsOwRvavjQVQ07olXLxVtPU/t/QhN+by/5t2hor0QFe2FqGgvREV7IT8RNGJuvzB7xgAA
+AABJRU5ErkJggg==</item>
+		<item item-id="45" content-encoding="gzip">H4sIAAAAAAAA/4xTSW/TQBR+4yVe6tQlkNDWKQklCYRNyYCQ6KlUBYHYpCDOlZuYNoiS4Lqo
+x6g/gBtnLvwExB1xQ4i/FN7ihMKJsZ7nzTffW/0cAIBCeYHis27i203e9ZK94eitDbRuo3iD
+UV8wi7G7RDvoP999nfQzRqDH9ga+C4f7463RscBPUBwEenPiU5SHJC5ABfmPvD9nWvfzpAww
+TFZK8+D3siwd7h5liWLmBkoIp5e1sf7X2WYHVpYmScSARimOWS3olW8AE9vRn3DfLLiyO57s
+ri+7t6ANDPIe+2Mo1QUIdOEHwIlf1B8f430Ai0z4UkSXyu7CTejCHe5aqO2fGCFYYkKGYiqj
+Cx2AM2ISss9bXHCJw028s5pq2ioheI7VkxKnW9b+d7x3K7r0C8OWz7OLQYVcYK+X9Qcsa1KB
+FcY/LxPOHV8VoEzASwIiieRUpcBoTfbqBSl0jZPCJGt8/jo/Q10MqxclxTpC65JinVO8JAfp
+dEPIhaZ4b7Rkb16WKC38OMrqYLc62C+4IrFa81htMW9elVhthK6J+za7vy5VNWZl3uDRCwd6
+Zy+Nx/s7r0bpQZw50jqaYIa34yyWyVjNJ4SseOoVO8FGsk4nPz4eHj5gPzL1VZpnlXNlTfEB
+Vf1/dObcydK4n+htk6+inFhTS6AiNSVNoYJGNWWoyETTmjJVZE0JsehqioqtImOyiVcF4pCV
+wxxU3Jm5hxw295HD5gvIYfMAOWxeJA5ZLTIHlZA4RJZ0w2dHB0k67MdvpCHyr9JvO4AhPmb+
+K/p5N/9ZwenDbwAAAP//AwAfBXiNdgQAAA==</item>
+		<item item-id="46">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</item>
+		<item item-id="47" content-encoding="gzip">H4sIAAAAAAAA/2xT3W4SURCes8v+AqVCUWBB5EesopWe2kR7hU3TmFirwXjdbGFtMSK43Rou
+SR/AO6+98RGM98Y7Y7zyIXyLOmdmi9b0kNkz851vZj4m56QAQKA9R3PJ1/FrB297wcFw/MYA
+te6hOYNxn7EEYQ8UbdR/uv8q6EeEQI/yNfyaR4eTzfGU4R00C4HenPgE7TeWeWYD/DIB0s7f
+WK3tWJQGmk5Odt78YRSFw/3jKBDE3EDLwL8rsVE/FxtUIBGFQeARINHSE3JNmesCzAywZPEr
+OqYtP+LetRzebZd3J8m7m5IadnuXRGlCrGId+eExwEkSFujgcxprCqMDK7AOHbivemQodeYu
+SiV0U4m9RO4J685K9xueOzmZ/YktsktUaZAD0LUprAHk5XtUO8vBZTr5lFfNaZBXGMgq4IUC
+CtzLLrLcQon3oseySyS7A1Cm+Ms8hgonFq+yyApCVRZZIZHXOChQUGOyVefqtQbv9aY0v2Ny
+4zpVj5pUfR2gJY0fyG/eYLyF/0xoqzgfWKbxzVpwk8e3TClrqom4xRobc41tblu/zRrbCN1h
+WW2StcLTqJ2N5y7dxMxA7h2E/uRw7+U4HPmRRdy8utAEb/mRzxelFF8YlUWPQMS3fIl8Fbn+
+dHi0TXX4EZTRdkXM5XWKPxDli9GdC9Cz4lYU+v1Abul05MXEqlgE4QnkeTgH9DALPU14OiZX
+hS68BJapioQ6O0XHEJ426+KRqTiqgkUcdGzOrwoHOZTuIofSk8ih9BRyKD2tOCprgTjoZBRH
+kVlwZvd4FITDvv+aR8KP9xHaAIb40+O36cbz/G+lzkV/AAAA//8DAEAPbQSIBAAA</item>
+		<item item-id="48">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
+RK5CYII=</item>
+		<item item-id="49" content-encoding="gzip">H4sIAAAAAAAA/4xTS2/TQBCe9duukzRJQ5I6kAeExwWFFZGg4lCqCpAoIAUhcatcx7RBhATX
+RTlG/QHcOHPhJyDuiDt/KczOOKZwYq3xznz7fTPj0doHAIH2Es0jX8e3E38YxceT2XsT1LqL
+5o5nEWMGYfcVbRq9OHobRykhMCK9hm/r9GS+N1swfIBmIzDKic/Q7iHvtQPwANMN3T+xWo95
+w1SaTt1V8uIP0zSZHJ2lsSDGDloJLi5jp/dXbFICI03iOCBAohXm5Fqy+QNgadryC+67lsO7
+7fLueLy7G1LDIh9xPpoQdwB8+fkpwLkHBTr45mMqYQ7hNk5lSNOCIkmXbkmq/vaKCG2Se16k
+0mXp/cRzp0IZxmWV+hVAVVZ+IVzeYrgKoGsL1XJNfsKel1W4RCdfa0qQjbPOtewGt1tv8t7Y
+5rab1PYAIKD4ex5Di4WNy9xkC6Er3GSLErc5qFPQYbLV5eydHu/dq1wFp24KY4AzGACO6BrX
+6uW1+izvXudafYRucPo+pb/J39VZf9ctukilsTw8TsL5yeGbWTINU5u4NXUfCd4P05CHsJ3f
+GVx6dqvVJd0iX0VeuJicPqI8fIfVVx6IjMtrhQ+I1v+j6+R2moRRLPd1OgoyYltsggjESnkC
+HRS1hSYCHaVtoYvAWCnEUEcrdEwRaMtdPLIUR6ls4qDjrOUuckjuIYfkG8ghuY8ckhcUR6mK
+xEGnpDiKzO2Wnp9N42QShe94IPznPUEbwwQfPfuxvGya/yz/YvAbAAD//wMA48IUI0QE
+AAA=</item>
+		<item item-id="50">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
+t7AiMSd1AAAAAElFTkSuQmCC</item>
+	</binaryContent>
+</worksheet>
